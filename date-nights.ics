@@ -6,678 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Date Nights
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:2026-12-23-winter-programming-break--bragtown@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Winter Programming Break @Bragtown
-LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
-DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
- ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
- anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
-  Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/18069984
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-restorative-yoga@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T120000
-DTEND;TZID=America/New_York:20261223T130000
-SUMMARY:Restorative Yoga
-LOCATION:Southwest Meeting Room\, Southwest Regional Library (3605 Shannon 
- Rd)\, Durham
-DESCRIPTION:Join us for a class for adults that will provide an opportunity
-  for you to relax through gentle stretching and mindful breathing. This cl
- ass is designed for anyone who would like to slow down\, connect with the 
- body and calm the mind. Both beginners and experienced yogis are welcome. 
- During the class\, you will be guided through a series of yoga poses and m
- indful breathing techniques intended to calm the busy mind and stretch the
-  body. Registration is required. \n\nPlease provide your own mat or a t | 
- Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/17232562
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-gentle-yoga---main@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T130000
-DTEND;TZID=America/New_York:20261223T140000
-SUMMARY:Gentle Yoga @ Main
-LOCATION:Main Library - Outdoors - 4th Floor Terrace\, Main Library (300 N.
-  Roxboro St)\, Durham
-DESCRIPTION:This series will take place on our outdoor terrace accessible f
- rom the library's 4th floor.\n\nNeed a break from your hectic schedule and
-  holiday stresses?  Release the stress of your day with outdoor Gentle Yog
- a at Main Library - Nicole Varnado\, RYT-200\, is offering this five-week 
- series of gentle flow yoga for adults on Wednesday afternoons!  Classes ar
- e accessible to all-comers\, and will include guided meditation\, breathwo
- rk\, movement\, and yoga philosophy.  Please bring a yoga mat or towel for
-   | Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/18032395
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-learn-to-play-mahjong@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T130000
-DTEND;TZID=America/New_York:20261223T160000
-SUMMARY:Learn to Play Mahjong
-LOCATION:North Meeting Room - Full Room\, North Regional Library (221 Milto
- n Rd)\, Durham
-DESCRIPTION:Learn to play American Mahjong\, a skill and luck game. Beginne
- rs are welcome. | Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/15734611
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-mahjong@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T150000
-DTEND;TZID=America/New_York:20261223T170000
-SUMMARY:Mahjong!
-LOCATION:Adult Programming Room\, South Regional Library (4505 S. Alston Av
- e)\, Durham
-DESCRIPTION:Join us at South Regional Library for mahjong\, Wednesdays from
-  2 p.m. to 4 p.m.\n\nThis program is designed for patron who already know 
- how to play mahjong\, please remember to bring your tiles and the current 
- National Mahjong League card which can be found on their website. | Source
- : Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/16177079
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-diy-snow-globes@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T163000
-DTEND;TZID=America/New_York:20261223T173000
-SUMMARY:DIY Snow Globes
-LOCATION:MakerLab\, Main Library (300 N. Roxboro St)\, Durham
-DESCRIPTION:Let it snow! Let it snow! Let it snow!\n\nAre you ready to shak
- e things up? Join us in the Makerlab for an afternoon of winter magic as y
- ou design and create your own snow globes. Come create your own miniature 
- winter wonderland! All materials will be provided. \n\n | Source: Durham C
- ounty Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/17705251
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-pop-music-contra-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T170000
-DTEND;TZID=America/New_York:20261223T200000
-SUMMARY:Pop Music Contra Dance
-LOCATION:Chatham Grove Community Center\, 1301 Andrews Store Rd\, Pittsboro
- \, NC\, 27312\, United States\, Triangle
-DESCRIPTION:SamWise Cat will be calling dances to recorded popular music of
-  several generations. Donations accepted. Facebook . | Source: Dance Gumbo
-  (Triangle dance aggregator\, next ~7 days) | Cost: unknown
-URL:https://www.dancegumbo.com/events/pop-music-contra-dance/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-cajun-or-honkytonk-dance-with-live-bands@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T213000
-SUMMARY:Cajun or Honkytonk Dance with Live Bands
-LOCATION:Lapin Bleu\, 106-A N. Graham St.\, Chapel Hill\, NC\, United State
- s\, Triangle
-DESCRIPTION:Dancing to a live band every Wednesday\, except for the last We
- dnesday of the month  (and in months where there are 5 Wednesdays their w
- ill be dancing on the 4th but not the 5th). Their Last Wednesday features 
- Jazz. The bands are mostly Cajun\, but often Honkytonk bands. For Cajun th
- ere is sometimes a lesson often at 7. Band Plays 7:30-9:30. Free. Pass the
-  hat. Colorful bar. Dancing always present - small dance space. Perry Haal
- and organizes the event and plays with most of the Cajun configuration | S
- ource: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: free
-URL:https://www.dancegumbo.com/events/cajun-or-honkytonk-dance-with-live-ba
- nds-2026-12-23/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-8-count-country-dance--swing-101-102-and-line-lesson--wednes
- days---no-lessons@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:8 Count Country Dance (Swing 101/102 and Line Lesson) Wednesdays - 
- No Lessons
-LOCATION:South Line Brewing Company Apex\, 2141 E Williams Street\, Apex\, 
- NC\, 27539\, United States\, Triangle
-DESCRIPTION:Melody and Doug of 8 Count Country sponsoring social dances. Co
- untry Swing 201 Lesson on Tuesdays. Country Swing 101/102 and Country Line
-  Dance Lesson on Wednesdays. Facebook.\nTIMES:\n7 pm - 8 pm - Country Swin
- g 101/102 Dance Lesson (for total beginners)8 - 8:30 pm - Country Line Dan
- ce Lesson\n8:30 - 10 pm - Social Dancing (Line and Swing)\n-----\nPrice is
-  $10 for both lesson and social dancing. Pay cash or Venmo at the door.\nS
- ocial dancing will include a mixed playlist of line dance songs and partn 
- | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: c
- heap
-URL:https://www.dancegumbo.com/events/8-count-country-dance-line-lesson-wed
- nesdays-in-fuquay-2026-12-23/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-raleigh-ecstatic-dance-wednesday--uufr-sanctuary@date-planni
- ng-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T193000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:Raleigh Ecstatic Dance Wednesday (UUFR Sanctuary)
-LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave.\, Ra
- leigh\, NC\, 27607\, United States\, Triangle
-DESCRIPTION:The dance wave is a form of ecstatic dance characterized as 90 
- minutes of speechless improvisational dance based somewhat on the 5 Rhythm
- s Ecstatic Dance concept of Gabrielle Roth. This can be either solo dancin
- g\, partner dancing\, contact improvisation\, or ad lib group. The experie
- nce can be meditative or spiritually oriented for some individuals. Dancer
- s of all ages are welcome and there typically is no talking during the dan
- ce. Dance opening circle begins somewhere between 6:30 to 8 PM dependi | S
- ource: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: chea
- p
-URL:https://www.dancegumbo.com/events/raleigh-ecstatic-dance-2026-12-24/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-wednesday-ecstatic-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T193000
-DTEND;TZID=America/New_York:20261223T210000
-SUMMARY:Wednesday Ecstatic Dance
-LOCATION:Unity Center of Peace\, 8800 Seawell School Rd.\, Chapel Hill\, NC
- \, 27516\, United States\, Triangle
-DESCRIPTION:Scott Campbell organizes a weekly Ecstatic Dance. For those new
-  to this form of dance the suggestion is to come at 7:30 for introduction.
-  Ecstatic Dance are typically 80-90 minutes of uninterrupted music and imp
- rovisational meditative dance\, often based on the 5 Rhythms ideas of the 
- late Gabrielle Roth 5Rhythms Suggested Donation is $10. Facebook . | Sourc
- e: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: cheap
-URL:https://www.dancegumbo.com/events/wednesday-ecstatic-dance-2026-10-14-2
- 026-10-21-2026-10-28-2026-11-04-2026-11-11-2026-11-18-2026-11-25-2026-12-0
- 2-2026-12-09-2026-12-16-2026-12-23/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-sun-assembly-english-country-dancing@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T203000
-DTEND;TZID=America/New_York:20261223T223000
-SUMMARY:Sun Assembly English Country Dancing
-LOCATION:Reality Center\, 916 Lamond Ave\, Durham\, NC\, 27701\, United Sta
- tes\, Triangle
-DESCRIPTION:English Country Dancing is a traditional group dance similar to
-  Contra with a caller and dancers in a long set. The Sun Assembly dance me
- ets every Wednesday and has Live Bands on the 2nd and 4th Wednesdays. Danc
- e 7:30-9:30\, no lesson. Suggested Donation is $10. . Website. | Source: D
- ance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: cheap
-URL:https://www.dancegumbo.com/events/sun-assembly-english-country-dancing/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-23-annie-velez-latin-dance-social@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261223T213000
-DTEND;TZID=America/New_York:20261224T010000
-SUMMARY:Annie Velez Latin Dance Social
-LOCATION:Cuya Cocktail Bar at Cortez Seafood\, 413 Glenwood Ave. \, Raleigh
- \, NC \, United States\, Triangle
-DESCRIPTION:Annie Velez with a social at Cuya. Lesson 8:30. Dancing 9 to  
- 12. $10 door. $8 PrePay Facebook . | Source: Dance Gumbo (Triangle dance a
- ggregator\, next ~7 days) | Cost: cheap
-URL:https://www.dancegumbo.com/events/annie-velez-latin-dance-lesson-and-so
- cial/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-winter-programming-break--bragtown@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Winter Programming Break @Bragtown
-LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
-DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
- ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
- anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
-  Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/18069985
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-gerald-finzi-s--in-terra-pax@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261224T223000
-DTEND;TZID=America/New_York:20261225T003000
-SUMMARY:Gerald Finzi's 'In Terra Pax'
-LOCATION:Duke Chapel\, Durham
-DESCRIPTION:The Duke Chapel Schola Cantorum\, soloists Ted Federle and Dani
- elle Assessor\, harpist Heather Hills\, Mallarmé Music\, and conductor Ze
- bulon Highben present composer Gerald Finzi's choral-orchestral work "In t
- erra pax." The music will be the prelude to the 11:00 p.m. Christmas Eve S
- ervice of Lessons and Carols.\n\nIn the final years of his life\, Finzi (1
- 901-1956) completed "In terra pax\," a setting of the nativity story from 
- Luke\, laced together with Robert Bridges's poem "Noel: Christmas Eve\, 19
- 13." | Source: Duke University Events -- Concert/Music | Cost: free
-URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-christmas-eve-lessons-and-carols@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261224T230000
-DTEND;TZID=America/New_York:20261225T010000
-SUMMARY:Christmas Eve Lessons and Carols
-LOCATION:Duke Chapel\, Durham
-DESCRIPTION:This is the traditional Lessons and Carols Christmas Eve Servic
- e with candlelight\, scripture readings\, and Christmas carols.\n\nAll are
-  welcome to attend this service\, which is free and open to the public. Fr
- ee parking is available in the Bryan Center Parking Garage at 125 Science 
- Drive\, with ADA parking available at the same address. \n\nPlease note: C
- hristmas Eve services often fill up\, so attendees are encouraged to arriv
- e early. Everyone attending Chapel Christmas Eve services is subject to se
- cu | Source: Duke University Events (university-wide\, all categories) | C
- ost: free
-URL:https://calendar.duke.edu/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-winter-programming-break--bragtown@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Winter Programming Break @Bragtown
-LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
-DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
- ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
- anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
-  Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/18069986
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-christmas-potluck-at-local-506@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261225
-SUMMARY:Christmas Potluck at Local 506
-LOCATION:Triangle-wide
-DESCRIPTION:Local 506\, at 506 W Franklin Street\, Chapel Hill\, North Caro
- lina\, is hosting a Christmas Day Potluck on December 25\, 2026\, from 7 p
- .m. to 1 a.m. If you’re sticking around Chapel Hill for the holidays or 
- just looking for a place to spend Christmas evening\, come on by! Bring a 
- dish and enjoy the […] The post Christmas Potluck at Local 506 appeared 
- first on Triangle on the Cheap . | Source: Triangle on the Cheap | Cost: c
- heap
-URL:https://triangleonthecheap.com/christmas-local-506/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-homes-for-the-holidays-gingerbread-competition@date-planning
- -vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261228
-SUMMARY:Homes for the Holidays Gingerbread Competition
-LOCATION:NC\, Hillsborough
-DESCRIPTION:Not Your Mother’s Gingerbread Competition\nHomes for the Holi
- days is an annual event held at participating businesses throughout Hillsb
- orough\, NC to celebrate the creative arts and bring joy to our community 
- this holiday season. Although it’s a contest\, the goal is to spread jo
- y\, create a festive atmosphere…and add to your shopping experience as y
- ou explore gift options for friends and family. \nVote for your favorite h
- ere! \nClick here for the map of gingerbread homes!  | Source: Visit Hill
- sborough (events) | Cost: unknown
-URL:https://visithillsboroughnc.com/event/homes-for-the-holidays-gingerbrea
- d-competition/2026-12-26/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261226T090000
-DTEND;TZID=America/New_York:20261226T120000
-SUMMARY:DFM Winter Market
-LOCATION:Durham Central Park\, 501 Foster Street\, Durham\, NC\, 27701\, Un
- ited States\, Durham
-DESCRIPTION:The Durham Farmers’ Market is a community of farmers\, grower
- s and crafters. We are strongly committed to local products: every item yo
- u see at the market was produced by the people selling it\, and it all com
- es from no more than 70 miles away. \nDuring the winter\, The Durham Farme
- rs’ Market is open every Saturday morning from 9am-Noon for local produc
- e\, flowers\, crafts and more! The main season and the Wednesday Market wi
- ll re-open from 3-6pm in the spring of 2027. \nIf you’d like more inform
- ation  | Source: Durham Central Park (incl. PLAYlist concert series) | Cos
- t: free
-URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2026-1
- 2-26/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-live-music-often-with-dancing-at-succotash@date-planning-vau
- lt
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261226T183000
-DTEND;TZID=America/New_York:20261226T210000
-SUMMARY:Live Music often with Dancing at Succotash
-LOCATION:Succotash\, 3219 Old Chapel Hill Road\, Durham\, NC\, United State
- s\, Triangle
-DESCRIPTION:Succotash Creole and Cajun Restaurant with frequent live music\
- , mostly Swing or Cajun\, though that varies and I wouldn't assume it is a
-  dance band\, check first. The dance space is not big but if it is a dance
- able band there are usually dancers. Sometimes there is a dance lesson pre
- ceding at 6:30 for specific bands\, check if it is not listed here. No cov
- er\, pass the hat. If you don't see the band here\, check the FB Page. | S
- ource: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: unkn
- own
-URL:https://www.dancegumbo.com/events/live-music-often-with-dancing-at-succ
- otash-2026-12-26/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-move-with-grace-4th-saturday-ballroom-social@date-planning-v
- ault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Move With Grace 4th Saturday Ballroom Social
-LOCATION:Move With Grace Ballroom\, 4015 University Dr\, Durham\, NC\, 2770
- 7\, United States\, Triangle
-DESCRIPTION:Jordan Jewell of Move With Grace Ballroom with a fourth Saturda
- y Social. $15. Facebook . Website . | Source: Dance Gumbo (Triangle dance 
- aggregator\, next ~7 days) | Cost: moderate
-URL:https://www.dancegumbo.com/events/move-with-grace-4th-saturday-ballroom
- -social-2026-01-24-2026-02-28-2026-03-28-2026-04-25-2026-05-23-2026-06-27-
- 2026-07-25-2026-08-22-2026-09-26-2026-10-24-2026-11-28-2026-12-26/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-pop-up-ballroom-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261226T200000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Pop Up Ballroom Dance
-LOCATION:Triangle Meeting Space\, 2603 S. Miami Blvd.\, Durham\, NC\, Unite
- d States\, Triangle
-DESCRIPTION:Cate Stewart with a Ballroom social. Dance 8-10. Back studio. 
-  $10 cash only. | Source: Dance Gumbo (Triangle dance aggregator\, next ~7
-  days) | Cost: cheap
-URL:https://www.dancegumbo.com/events/pop-up-ballroom-dance/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-noche-latina-latin-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261226T200000
-DTEND;TZID=America/New_York:20261227T010000
-SUMMARY:Noche Latina Latin Dance
-LOCATION:Speakeasy\, 100 E. Main St\, Carrboro\, NC\, 27510\, United States
- \, Triangle
-DESCRIPTION:DJ Jaime Camacho with a Latin Dance every last Saturday of the 
- Month. Salsa\, Merengue\, Bachata\, Cumbia. Lesson 8 PM. Dancing until. Fa
- cebook . | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) 
- | Cost: unknown
-URL:https://www.dancegumbo.com/events/noche-latina-latin-dance-2026-12-26/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-kwanzaa-celebration-at-fruit-of-labor-world-cultural-center-
- in-raleigh-dec--27@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261227
-SUMMARY:Kwanzaa Celebration at Fruit of Labor World Cultural Center in Rale
- igh Dec. 27
-LOCATION:Triangle-wide
-DESCRIPTION:Fruit of Labor World Cultural Center\, 4200 Lake Ridge Drive\, 
- Raleigh\, North Carolina\, is holding its annual Kwanzaa Celebration on Sa
- turday\, December 27\, 2026\, from 3 to 6 p.m. Please RSVP by calling 919-
- 876-7187 or emailing fruitoflaborwcc@netscape.com. African-Americans & Afr
- icans from the diaspora are invited to come celebrate the “First Fruits 
- of the Harvest” with […] The post Kwanzaa Celebration at Fruit of Labo
- r World Cultural Center in Raleigh Dec. 27 appeared first on Triangle on t
- he Che | Source: Triangle on the Cheap | Cost: cheap
-URL:https://triangleonthecheap.com/kwanzaa-fruit-of-labor/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-kwanzaa-celebration-in-carrboro-dec--27@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261227
-SUMMARY:Kwanzaa Celebration in Carrboro Dec. 27
-LOCATION:Triangle-wide
-DESCRIPTION:The Town of Carrboro is hosting a Kwanzaa celebration on Sunday
- \, December 27\, 2026\, from 4 to 7 p.m.\, at Drakeford Library Complex\, 
- 203 S Greensboro Street\, Carrboro\, North Carolina. This is a FREE event.
-  The Kwanzaa celebration will honor the rich cultural heritage and endurin
- g spirit of the African American community. Enjoy a vibrant […] The post
-  Kwanzaa Celebration in Carrboro Dec. 27 appeared first on Triangle on the
-  Cheap . | Source: Triangle on the Cheap | Cost: free
-URL:https://triangleonthecheap.com/kwanzaa-carrboro/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-lac-dancewave-ecstatic-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261227T111100
-DTEND;TZID=America/New_York:20261227T140000
-SUMMARY:LAC Dancewave Ecstatic Dance
-LOCATION:Living Arts Collective\, 410 W. Geer St\, Durham\, NC\, 27701\, Un
- ited States\, Triangle
-DESCRIPTION:Living Arts Collective on Sundays. The dance wave is a form of 
- ecstatic dance characterized as 90 minutes of speechless improvisational d
- ance based somewhat on the 5 Rhythms Ecstatic Dance concept of Gabrielle R
- oth. This can be either solo dancing\, partner dancing\, contact improvisa
- tion\, or ad lib group. Rough start times are gathering at 11:11 AM\, danc
- e opening circle at 11:45 AM\, the dance at 12 PM\, and the optional closi
- ng circle at 1:30 PM. The experience can be meditative or spiritually ori 
- | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: c
- heap
-URL:https://www.dancegumbo.com/events/lac-dancewave-ecstatic-dance-2026-12-
- 27/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-cdc-evening-swing-dance-with-afternoon-intermediate-workshop
- s@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261227T150000
-DTEND;TZID=America/New_York:20261227T220000
-SUMMARY:CDC Evening Swing Dance with Afternoon Intermediate Workshops
-LOCATION:Raleigh Elks Lodge\, 5538 Lead Mine Road\, Raleigh\, NC\, 27612\, 
- United States\, Triangle
-DESCRIPTION:Wesley Boz and Carolina Dance Club pairs up the weekly Swing da
- nce from 6-9:45 PM with an afternoon event from 3-6 PM which on third and 
- fourth Sundays will be workshops\, as this Sunday. 1st Sundays are afterno
- on Ballroom\, 2nd Sundays are Country. The Swing dance will feature multip
- le styles - East Coast Swing\, Lindy Hop\, West Coast Swing\, Country Swin
- g\, Balboa\, Hustle and some dancers favorites - Blues\, Country Two Step\
- , Foxtrot\, Cha Cha\, and Night Club Two Step.\n\nThere will be three afte
- rnoon  | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | 
- Cost: cheap
-URL:https://www.dancegumbo.com/events/cdc-evening-swing-dance-with-afternoo
- n-intermediate-workshops-2026-12-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-fantasia-latin-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261227T180000
-DTEND;TZID=America/New_York:20261227T220000
-SUMMARY:Fantasia Latin Dance
-LOCATION:Railway Smoke and Beverage\, 306 S. White St.\, Wake Forest\, NC\,
-  United States\, Triangle
-DESCRIPTION:DJ Juan Pachanga and CB entertainment with a weekly event featu
- ring Salsa\, Bachata\, Merengue\, Cumbia. $10 Cover. Lesson 6 PM. Facebook
-  . | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost
- : cheap
-URL:https://www.dancegumbo.com/events/fantasia-latin-dance-2026-11-08-2026-
- 11-15-2026-11-22-2026-11-29-2026-12-06-2026-12-13-2026-12-20-2026-12-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-sunday-with-sabor-latin-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261227T180000
-DTEND;TZID=America/New_York:20261227T220000
-SUMMARY:Sunday with Sabor Latin Dance
-LOCATION:Splits Bar and Lounge\, 403 Glenwood Ave.\, Raleigh\, NC\, United 
- States\, Triangle
-DESCRIPTION:Lumy Algarin of La Luz Dance with DJ Gringo. Lesson 6 followed 
- by dance with salsa and bachata. $10 via Venmo before 6 PM and $12 after 6
-  PM. Facebook . | Source: Dance Gumbo (Triangle dance aggregator\, next ~7
-  days) | Cost: cheap
-URL:https://www.dancegumbo.com/events/sunday-with-sabor-latin-dance-2026-12
- -06-2026-12-13-2026-12-20-2026-12-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-sunday-salsa-social@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261227T183000
-DTEND;TZID=America/New_York:20261227T213000
-SUMMARY:Sunday Salsa Social
-LOCATION:Triangle Meeting Space\, 2603 S. Miami Blvd.\, Durham\, NC\, Unite
- d States\, Triangle
-DESCRIPTION:Every Sunday Dance. Salsa for dancers (at least 40-60%) with Ba
- chata (30-50%) and the rest Cha Cha\, Kizomba\, Merengue\, Cumbia. All mus
- ic for dancers\, not club style. Informal\, no dress code . $10 . $8 for s
- tudents or active military with ID. Children 16 and under free and welcome
- . Salsa lesson at 6:30. Dance 7:15-9:30. Children 16 and under welcome and
-  free. Info 919-590-7280\n\nLike the Sunday Salsa Social Page on FB at (1)
-  Sunday Salsa Social | Facebook\n\nBack Studio until further notice at bac
- k  | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost
- : cheap
-URL:https://www.dancegumbo.com/events/sunday-salsa-social-2026-12-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-winter-programming-break--bragtown@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Winter Programming Break @Bragtown
-LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
-DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
- ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
- anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
-  Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/18069987
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-lac-contact-improv-jam--open-movement@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261228T190000
-DTEND;TZID=America/New_York:20261228T210000
-SUMMARY:LAC Contact Improv Jam (Open Movement)
-LOCATION:Living Arts Collective\, 410 W. Geer St\, Durham\, NC\, 27701\, Un
- ited States\, Triangle
-DESCRIPTION:\nLiving Arts Collective jams seek to create a SAFE\, FRIENDLY
- \, and CONSCIOUS container for exploring Contact Improvisation through ope
- n jamming.\n\nAubrey &amp\; Bru Roze\, Toni Craige\, Anna Whitaker\, Len F
- oyle\, Emma Little\, Ray Schwartz\, and a rotation of other teachers will 
- be hosting the space. Sound will vary ~ some jams will be without music\, 
- some may have a bit of ambient recorded music\, and some have musicians to
-  jam with us. Some jams will have a guided warm-up. See the details upon o
- nline re | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) 
- | Cost: cheap
-URL:https://www.dancegumbo.com/events/lac-contact-improv-jam-open-movement-
- 2026-12-28/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-mambo-mondays-at-westwood@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261228T190000
-DTEND;TZID=America/New_York:20261228T230000
-SUMMARY:Mambo Mondays at Westwood
-LOCATION:Westwood Cocktail Bar\, 518 W Jones St.\,  Raleigh\, NC\,  27603 \
- , United States\, Triangle
-DESCRIPTION:Every Monday\, Salsa only event. Beginner Lesson at 7-7:30 then
-  dancing until 11. No charge at this point Facebook . | Source: Dance Gumb
- o (Triangle dance aggregator\, next ~7 days) | Cost: free
-URL:https://www.dancegumbo.com/events/mambo-mondays-at-westwood-2026-12-28/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-winter-programming-break--bragtown@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Winter Programming Break @Bragtown
-LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
-DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
- ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
- anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
-  Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/18069988
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-project-hail-mary-movie-showing@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261229T173000
-DTEND;TZID=America/New_York:20261229T203000
-SUMMARY:Project Hail Mary Movie Showing
-LOCATION:Southwest Meeting Room\, Southwest Regional Library (3605 Shannon 
- Rd)\, Durham
-DESCRIPTION:Celebrate the end of the year with a heartwarming film about fr
- iendship\, the human spirit\, and aliens. The library will be showing Proj
- ect Hail Mary based on the book by Andy Weir. This film is rated PG-13. Po
- pcorn will be served. This program is for teens\, emerging adults\, and ad
- ults! | Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/17454977
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-diy-neon-sign@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T200000
-SUMMARY:DIY Neon Sign
-LOCATION:SLW Meeting Room - Side 1\, Stanford L. Warren Branch Library (120
- 1 Fayetteville St)\, Durham
-DESCRIPTION:Start your new year off with something bright! Come make your o
- wn neon sign! All materials provided. This program is for tweens and teens
- . | Source: Durham County Library | Cost: free
-URL:https://durhamcountylibrary.libcal.com/event/17977079
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-8-count-country-dance--swing-201-lesson--tuesdays---no-lesso
- ns@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261229T190000
-DTEND;TZID=America/New_York:20261229T220000
-SUMMARY:8 Count Country Dance (Swing 201 Lesson) Tuesdays - No Lessons
-LOCATION:South Line Brewing Company Apex\, 2141 E Williams Street\, Apex\, 
- NC\, 27539\, United States\, Triangle
-DESCRIPTION:Melody and Doug of 8 Count Country sponsoring social dances. Co
- untry Swing 201 Lesson on Tuesdays. Country Swing 101/102 and Country Line
-  Dance Lesson on Wednesdays. Facebook.\nTIMES:7 pm - 8 pm - Country Swing 
- 201 Dance Lesson (not for total beginners)\n8 - 10 pm - Social Dancing (Sw
- ing and Line)\n-----\n$10 for both lesson and social dancing. Pay cash or 
- Venmo at the door.\nSocial dancing will include a mixed playlist of line d
- ance songs and partner dancing.\nConcessions available\; no outside food o
-  | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: 
- cheap
-URL:https://www.dancegumbo.com/events/8-count-country-dance-swing-lesson-we
- dnesdays-in-new-hill-2026-12-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-dpac-broadway-----mamma-mia@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261229T193000
-DTEND;TZID=America/New_York:20270103T213000
-SUMMARY:DPAC Broadway -- "Mamma Mia!"
-LOCATION:DPAC (Durham Performing Arts Center)\, Durham
-DESCRIPTION:Runs Dec 29\, 2026-Jan 3\, 2027. From $50. Per seat before tax 
- and fees. DPAC Digital Lottery may apply (dpacnc.com/events/special-offers
- -2). Source: Events/Musicals & Wicked.md. | Source: Manual (confirmed by h
- and) | Cost: splurge
-URL:https://www.dpacnc.com/broadway
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-open-mic-at-yonder@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261229T193000
-DTEND;TZID=America/New_York:20261229T230000
-SUMMARY:Open Mic at Yonder
-LOCATION:Yonder: Southern Cocktails & Brew\, 114 W King St\, Hillsborough\,
-  NC\, 27278\, United States\, Hillsborough
-DESCRIPTION:Orange County’s BEST ACOUSTIC Open Mic!\n\n🎤 Yonder Open M
- ic NightEvery Tuesday\, Hillsborough’s coziest living room turns into a 
- showcase of local talent—and you’re invited! Whether you’re a season
- ed performer or just ready to belt out a tune after a beer\, Yonder’s Op
- en Mic is the place to be. \n🕢 Starts at 7:30 PM with poetry & spoken w
- ord\, followed by live music from 8–11ish\, and maybe a late-night jam i
- f the vibe is right. \n🎶 Got something to share? \n\nSign-ups open at 7
-  PM (in person)\nMusicians: | Source: Visit Hillsborough (events) | Cost: 
- unknown
-URL:https://visithillsboroughnc.com/event/open-mic-at-yonder/2026-12-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-tuesday-salsa-after-work-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261229T221500
-DTEND;TZID=America/New_York:20261230T010000
-SUMMARY:Tuesday Salsa After Work Dance
-LOCATION:Carmen's Cuban Cafe\, 108 Factory Shops Rd\, Morrisville\, NC\, Un
- ited States\, Triangle
-DESCRIPTION:Betto Herrera and Mambo Dinamico with a weekly dance. The mix i
- s mostly Salsa and Bachata and designed for dancers. $7 https://mambodinam
- ico.com/ | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) 
- | Cost: cheap
-URL:https://www.dancegumbo.com/events/tuesday-salsa-after-work-dance-vaccin
- e-required/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-30-winter-programming-break--bragtown@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Winter Programming Break @Bragtown
@@ -691,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-wendy-s-celebrates-national-bacon-day-with-1--jr--bacon-chee
  seburgers-dec--30--with-purchase@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261230
 SUMMARY:Wendy’s celebrates National Bacon Day with 1¢ Jr. Bacon Cheesebu
@@ -708,23 +38,8 @@ DESCRIPTION:Wendy’s is celebrating National Bacon Day with a special deal
 URL:https://triangleonthecheap.com/wendys-national-bacon-day/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-30-wednesday-shag-night@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261230T000000
-DTEND;TZID=America/New_York:20261230T000000
-SUMMARY:Wednesday Shag Night
-LOCATION:Roxy's Bar and Grill\, 107 Edinburgh South Dr.\, Cary\, NC\, 27511
- \, United States\, Triangle
-DESCRIPTION:Gary and Deb Gibson of the former Loafers will be doing a shag 
- night on Wednesdays\, until they find a new club\, date unknown. $10. Face
- book . | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | 
- Cost: cheap
-URL:https://www.dancegumbo.com/events/wednesday-shag-night-2026-12-16-2026-
- 12-23-2026-12-30/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-30-restorative-yoga@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261230T120000
 DTEND;TZID=America/New_York:20261230T130000
 SUMMARY:Restorative Yoga
@@ -741,30 +56,38 @@ DESCRIPTION:Join us for a class for adults that will provide an opportunity
 URL:https://durhamcountylibrary.libcal.com/event/17232579
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-30-8-count-country-dance--swing-101-102-and-line-lesson--wednes
- days---no-swing-lesson@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261230T190000
-DTEND;TZID=America/New_York:20261230T220000
-SUMMARY:8 Count Country Dance (Swing 101/102 and Line Lesson) Wednesdays - 
- No Swing Lesson
-LOCATION:South Line Brewing Company Apex\, 2141 E Williams Street\, Apex\, 
- NC\, 27539\, United States\, Triangle
-DESCRIPTION:Melody and Doug of 8 Count Country sponsoring social dances. Co
- untry Swing 201 Lesson on Tuesdays. Country Swing 101/102 and Country Line
-  Dance Lesson on Wednesdays. Facebook.\nTIMES:\n7 pm - 8 pm - Country Swin
- g 101/102 Dance Lesson (for total beginners)8 - 8:30 pm - Country Line Dan
- ce Lesson\n8:30 - 10 pm - Social Dancing (Line and Swing)\n-----\nPrice is
-  $10 for both lesson and social dancing. Pay cash or Venmo at the door.\nS
- ocial dancing will include a mixed playlist of line dance songs and partn 
- | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: c
- heap
-URL:https://www.dancegumbo.com/events/8-count-country-dance-line-lesson-wed
- nesdays-in-fuquay-2026-12-30/
+UID:2026-12-30-gentle-yoga---main@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T140000
+SUMMARY:Gentle Yoga @ Main
+LOCATION:Main Library - Outdoors - 4th Floor Terrace\, Main Library (300 N.
+  Roxboro St)\, Durham
+DESCRIPTION:This series will take place on our outdoor terrace accessible f
+ rom the library's 4th floor.\n\nNeed a break from your hectic schedule and
+  holiday stresses?  Release the stress of your day with outdoor Gentle Yog
+ a at Main Library - Nicole Varnado\, RYT-200\, is offering this five-week 
+ series of gentle flow yoga for adults on Wednesday afternoons!  Classes ar
+ e accessible to all-comers\, and will include guided meditation\, breathwo
+ rk\, movement\, and yoga philosophy.  Please bring a yoga mat or towel for
+   | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18032396
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-learn-to-play-mahjong@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T160000
+SUMMARY:Learn to Play Mahjong
+LOCATION:North Meeting Room - Full Room\, North Regional Library (221 Milto
+ n Rd)\, Durham
+DESCRIPTION:Learn to play American Mahjong\, a skill and luck game. Beginne
+ rs are welcome. | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/15734612
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-wednesday-ecstatic-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T210000
 SUMMARY:Wednesday Ecstatic Dance
@@ -781,24 +104,9 @@ URL:https://www.dancegumbo.com/events/wednesday-ecstatic-dance-2026-10-14-2
  2-2026-12-09-2026-12-16-2026-12-23-2026-12-30/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-30-sun-assembly-english-country-dancing@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261230T203000
-DTEND;TZID=America/New_York:20261230T223000
-SUMMARY:Sun Assembly English Country Dancing
-LOCATION:Reality Center\, 916 Lamond Ave\, Durham\, NC\, 27701\, United Sta
- tes\, Triangle
-DESCRIPTION:English Country Dancing is a traditional group dance similar to
-  Contra with a caller and dancers in a long set. The Sun Assembly dance me
- ets every Wednesday and has Live Bands on the 2nd and 4th Wednesdays. Danc
- e 7:30-9:30\, no lesson. Suggested Donation is $10. . Website. | Source: D
- ance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: cheap
-URL:https://www.dancegumbo.com/events/sun-assembly-english-country-dancing/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-30-the-swing-space-wednesday-west-coast-swing-social@date-plann
  ing-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261230T203000
 DTEND;TZID=America/New_York:20261230T223000
 SUMMARY:The Swing Space Wednesday West Coast Swing Social
@@ -814,41 +122,22 @@ URL:https://www.dancegumbo.com/events/the-swing-space-wednesday-west-coast-
  swing-social-2026-12-30/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-30-annie-velez-latin-dance-social@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261230T213000
-DTEND;TZID=America/New_York:20261231T010000
-SUMMARY:Annie Velez Latin Dance Social
-LOCATION:Cuya Cocktail Bar at Cortez Seafood\, 413 Glenwood Ave. \, Raleigh
- \, NC \, United States\, Triangle
-DESCRIPTION:Annie Velez with a social at Cuya. Lesson 8:30. Dancing 9 to  
- 12. $10 door. $8 PrePay Facebook . | Source: Dance Gumbo (Triangle dance a
- ggregator\, next ~7 days) | Cost: cheap
-URL:https://www.dancegumbo.com/events/annie-velez-latin-dance-lesson-and-so
- cial/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-new-year-s-eve-pickle-drop-and-fireworks-in-mount-olive--and
- -free-pickles@date-planning-vault
-DTSTAMP:20261223T173907Z
+UID:2026-12-31-winter-programming-break--bragtown@date-planning-vault
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-SUMMARY:New Year’s Eve Pickle Drop and Fireworks in Mount Olive (and free
-  pickles)
-LOCATION:Triangle-wide
-DESCRIPTION:Looking for New Year’s Eve fireworks pretty close to the Tria
- ngle? And maybe an earlier bedtime? And maybe a Pickle Drop? And free pick
- les? Read on. Mt. Olive Pickle Company is holding its 27th annual New Year
- ’s Eve Pickle Drop on Thursday\, December 31\, 2026. This is an early Ne
- w Year’s Eve event\, from 5 […] The post New Year’s Eve Pickle Drop 
- and Fireworks in Mount Olive (and free pickles) appeared first on Triangle
-  on the Cheap . | Source: Triangle on the Cheap | Cost: free
-URL:https://triangleonthecheap.com/mount-olive-new-years-eve/
+DTEND;VALUE=DATE:20270101
+SUMMARY:Winter Programming Break @Bragtown
+LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
+DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
+ ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
+ anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
+  Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18069990
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-wral-s-first-night-raleigh---all-the-details@date-planning-v
  ault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
 SUMMARY:WRAL’s First Night Raleigh — all the details!
@@ -864,28 +153,24 @@ DESCRIPTION:WRAL’s First Night Raleigh returns for New Year’s Eve\, off
 URL:https://triangleonthecheap.com/first-night-raleigh/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-roaring--20s-new-year-s-eve-at-the-alibi-speakeasy--franklin
- ton@date-planning-vault
-DTSTAMP:20261223T173907Z
+UID:2026-12-31-oxford--nc-s-new-year-s-eve-pepper-drop@date-planning-vault
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
-SUMMARY:Roaring ’20s New Year’s Eve at The Alibi Speakeasy\, Franklinto
- n
+SUMMARY:Oxford\, NC’s New Year’s Eve Pepper Drop
 LOCATION:Triangle-wide
-DESCRIPTION:The Alibi Speakeasy\, at 7C W Mason Street\, Franklinton\, Nort
- h Carolina\, is hosting Roaring ’20s New Year’s Eve on Thursday\, Dece
- mber 31\, 2026\, from 3 p.m. to 1 a.m. There’s no cover charge. No ticke
- ts. Age 21+ only. 1920s attire encouraged but not required. What to Expect
-  The post Roaring ’20s New Year’s Eve at The Alibi Speakeasy\, Frankli
- nton appeared first on Triangle on the Cheap . | Source: Triangle on the C
- heap | Cost: cheap
-URL:https://triangleonthecheap.com/new-years-eve-alibi-speakeasy-franklinto
- n/
+DESCRIPTION:Oxford\, North Carolina\, is hosting its first New Year’s Eve
+  Pepper Drop on Thursday\, December 31\, 2026\, from 6 to 10 p.m. This is 
+ a FREE family-friendly event in Downtown Oxford. Oxford is in Granville Co
+ unty\, about 30 miles to the northeast of Durham. What to expect: The post
+  Oxford\, NC’s New Year’s Eve Pepper Drop appeared first on Triangle o
+ n the Cheap . | Source: Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/oxford-nye/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-avalokiteshvara--peace-is-possible--potluck-evening-dec--31@
  date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
 SUMMARY:Avalokiteshvara “Peace is Possible” Potluck Evening Dec. 31
@@ -901,43 +186,9 @@ DESCRIPTION:Kosala Kadampa Buddhist Center\, 101 Cosgrove Avenue\, Suite 14
 URL:https://triangleonthecheap.com/kosala-kadampa-buddhist-center/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-fuss-free-nye-party-at-boxcar-bar---arcade-raleigh@date-plan
- ning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-SUMMARY:Fuss-Free NYE Party at Boxcar Bar + Arcade Raleigh
-LOCATION:Triangle-wide
-DESCRIPTION:Boxcar Bar + Arcade\, 330 W Davie Street\, Raleigh\, North Caro
- lina\, is hosting a Fuss-Free New Year’s Eve party for those who don’t
-  want to spend a ton of money. There’s no cover\, no tickets\, no dress 
- code. Just show up ready to welcome 2027! The party takes place Thursday\,
-  December 31\, 2026\, from 12 […] The post Fuss-Free NYE Party at Boxcar
-  Bar + Arcade Raleigh appeared first on Triangle on the Cheap . | Source: 
- Triangle on the Cheap | Cost: free
-URL:https://triangleonthecheap.com/boxcar-bar-arcade-raleigh-nye/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-braswell-family-farms-new-year-s-eve-egg-drop-in-nashville--
- nc@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20261231
-SUMMARY:Braswell Family Farms New Year’s Eve Egg Drop in Nashville\, NC
-LOCATION:Triangle-wide
-DESCRIPTION:Looking for an early\, low-cost New Year’s Eve celebration wi
- th the family? If you’re willing to drive just a bit east\, here’s one
-  for you! The 4rd Annual Braswell Family Farms New Year’s Eve Egg Drop t
- akes place Thursday\, December 31\, 2026\, from 4 to 8 p.m.\, at Nashville
-  Junction\, 723 S Barnes Street\, Nashville\, […] The post Braswell Fami
- ly Farms New Year’s Eve Egg Drop in Nashville\, NC appeared first on Tri
- angle on the Cheap . | Source: Triangle on the Cheap | Cost: cheap
-URL:https://triangleonthecheap.com/nye-egg-drop-nashville/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-fuss-free-nye-party-at-boxcar-bar---arcade-durham@date-plann
  ing-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20261231
 SUMMARY:Fuss-Free NYE Party at Boxcar Bar + Arcade Durham
@@ -952,9 +203,131 @@ DESCRIPTION:Boxcar Bar + Arcade\, 621 Foster Street\, Durham\, North Caroli
 URL:https://triangleonthecheap.com/boxcar-bar-arcade-durham-nye/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-fuss-free-nye-party-at-boxcar-bar---arcade-raleigh@date-plan
+ ning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+SUMMARY:Fuss-Free NYE Party at Boxcar Bar + Arcade Raleigh
+LOCATION:Triangle-wide
+DESCRIPTION:Boxcar Bar + Arcade\, 330 W Davie Street\, Raleigh\, North Caro
+ lina\, is hosting a Fuss-Free New Year’s Eve party for those who don’t
+  want to spend a ton of money. There’s no cover\, no tickets\, no dress 
+ code. Just show up ready to welcome 2027! The party takes place Thursday\,
+  December 31\, 2026\, from 12 […] The post Fuss-Free NYE Party at Boxcar
+  Bar + Arcade Raleigh appeared first on Triangle on the Cheap . | Source: 
+ Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/boxcar-bar-arcade-raleigh-nye/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-new-year-s-eve-at-the-plant-in-pittsboro--with-hourly-apple-
+ drops@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+SUMMARY:New Year’s Eve at The Plant in Pittsboro\, with hourly apple drop
+ s
+LOCATION:Triangle-wide
+DESCRIPTION:Come out to The Plant\, 192 Lorax Lane\, Pittsboro\, North Caro
+ lina\, for a New Year’s Eve celebration. It will take place on Thursday\
+ , December 31\, 2026\, from 6 p.m. until midnight. It’s free to attend. 
+ Attire is casual. The celebration features: Look for updates in the Facebo
+ ok event. The post New Year’s Eve at The Plant in Pittsboro\, with hourl
+ y apple drops appeared first on Triangle on the Cheap . | Source: Triangle
+  on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/new-years-eve-the-plant-pittsboro/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-noon-year-s-eve-at-downtown-cary-park@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+SUMMARY:Noon Year’s Eve at Downtown Cary Park
+LOCATION:Triangle-wide
+DESCRIPTION:Celebrate the New Year a little early with the kids. Bring them
+  to Downtown Cary Park\, 327 S Academy Street\, Cary\, North Carolina for 
+ Noon Year’s Eve on December 31\, 2026\, for Noon Year’s Eve. The early
+  festivities take place from 10 a.m. to 1 p.m. at Academy Pavilion. This i
+ s a free event. Join […] The post Noon Year’s Eve at Downtown Cary Par
+ k appeared first on Triangle on the Cheap . | Source: Triangle on the Chea
+ p | Cost: free
+URL:https://triangleonthecheap.com/noon-years-eve-downtown-cary-park/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-braswell-family-farms-new-year-s-eve-egg-drop-in-nashville--
+ nc@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+SUMMARY:Braswell Family Farms New Year’s Eve Egg Drop in Nashville\, NC
+LOCATION:Triangle-wide
+DESCRIPTION:Looking for an early\, low-cost New Year’s Eve celebration wi
+ th the family? If you’re willing to drive just a bit east\, here’s one
+  for you! The 4rd Annual Braswell Family Farms New Year’s Eve Egg Drop t
+ akes place Thursday\, December 31\, 2026\, from 4 to 8 p.m.\, at Nashville
+  Junction\, 723 S Barnes Street\, Nashville\, […] The post Braswell Fami
+ ly Farms New Year’s Eve Egg Drop in Nashville\, NC appeared first on Tri
+ angle on the Cheap . | Source: Triangle on the Cheap | Cost: cheap
+URL:https://triangleonthecheap.com/nye-egg-drop-nashville/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-new-year-s-eve-pickle-drop-and-fireworks-in-mount-olive--and
+ -free-pickles@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+SUMMARY:New Year’s Eve Pickle Drop and Fireworks in Mount Olive (and free
+  pickles)
+LOCATION:Triangle-wide
+DESCRIPTION:Looking for New Year’s Eve fireworks pretty close to the Tria
+ ngle? And maybe an earlier bedtime? And maybe a Pickle Drop? And free pick
+ les? Read on. Mt. Olive Pickle Company is holding its 27th annual New Year
+ ’s Eve Pickle Drop on Thursday\, December 31\, 2026. This is an early Ne
+ w Year’s Eve event\, from 5 […] The post New Year’s Eve Pickle Drop 
+ and Fireworks in Mount Olive (and free pickles) appeared first on Triangle
+  on the Cheap . | Source: Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/mount-olive-new-years-eve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-noon-year-s-eve-celebration-at-museum-of-life---science--par
+ t-of-regular-admission@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+SUMMARY:Noon Year’s Eve celebration at Museum of Life + Science (part of 
+ regular admission)
+LOCATION:Triangle-wide
+DESCRIPTION:Museum of Life + Science\, at 433 W Murray Avenue\, Durham\, No
+ rth Carolina\, is presenting Noon Year’s Eve on Thursday\, December 31\,
+  2026\, from 10 a.m. to 1 p.m. This special New Year’s event for childre
+ n and their families is included in regular admission\, which is $24 for a
+ dults\, $22 for seniors ages 65+ and […] The post Noon Year’s Eve cele
+ bration at Museum of Life + Science (part of regular admission) appeared f
+ irst on Triangle on the Cheap . | Source: Triangle on the Cheap | Cost: mo
+ derate
+URL:https://triangleonthecheap.com/new-year-museum-life-science/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-glow-new-year-s-party---dance-fitness-party@date-planning-va
+ ult
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20261231
+SUMMARY:GLOW New Year’s Party — Dance Fitness Party
+LOCATION:Triangle-wide
+DESCRIPTION:GLOW NYE 90-minute Dance Fitness Party is a celebration designe
+ d to help you close out the year with joy and intention. It takes place Th
+ ursday\, December 31\, 2026\, from 6:30 to 8 p.m.\, at The 360 Approach St
+ udio\, 404 Hunt Street\, Suite 135\, Durham\, North Carolina. Tickets are 
+ $17. Buy tickets here. They’ll kick things […] The post GLOW New Year
+ s Party — Dance Fitness Party appeared first on Triangle on the Cheap 
+ . | Source: Triangle on the Cheap | Cost: moderate
+URL:https://triangleonthecheap.com/glow-new-years-party/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-rickeyreelz-new-years-eve-black-tie-latin-gala@date-planning
  -vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T000000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:RickeyReelz New Years Eve Black Tie Latin Gala
@@ -969,7 +342,7 @@ URL:https://www.dancegumbo.com/events/rickeyreelz-new-years-eve-black-tie-l
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:New Year's Eve Dance
@@ -983,7 +356,7 @@ URL:https://tcdancers.org/new-events/2026/12/31/new-years-eve-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve-dancewave-at-living-arts@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T213000
 SUMMARY:New Year's Eve DanceWave at Living Arts
@@ -1003,7 +376,7 @@ URL:https://www.dancegumbo.com/events/new-years-eve-dancewave-at-living-art
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-wake-county-shriners-nye-ballroom-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20270101T010000
 SUMMARY:Wake County Shriners NYE Ballroom Dance
@@ -1019,7 +392,7 @@ URL:https://www.dancegumbo.com/events/wake-county-shriners-with-ballroom-da
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-tcd-new-year-s-eve-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T193000
 DTEND;TZID=America/New_York:20261231T235900
 SUMMARY:TCD New Year's Eve Dance
@@ -1030,8 +403,43 @@ DESCRIPTION:Triangle Country Dancers' New Year's Eve contra\, 7:30pm to mid
 URL:https://tcdancers.org/new-events/2026/12/31/new-years-eve-dance
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-district-new-year-s-eve-spectacular-in-fayetteville@date-pla
+ nning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20261231T193000
+DTEND;TZID=America/New_York:20261231T213000
+SUMMARY:District New Year’s Eve Spectacular in Fayetteville
+LOCATION:Triangle-wide
+DESCRIPTION:Celebrate New Year’s Eve in Downtown Fayetteville\, NC\, at D
+ istrict New Year’s Eve Spectacular. It takes place at Festival Park\, 33
+ 5 Ray Avenue\, Fayetteville\, North Carolina\, on Thursday\, December 31\,
+  2026\, from 7:30 p.m. to 12:30 a.m. Admission is free\, although VIP tick
+ ets are available. This event features live music\, a children’s countdo
+ wn at 9 […] The post District New Year’s Eve Spectacular in Fayettevil
+ le appeared first on Triangle on the Cheap . | Source: Triangle on the Che
+ ap | Cost: free
+URL:https://triangleonthecheap.com/fayetteville-new-years-eve/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-gary-and-deb-s-loafer-s-new-years-eve---shag--wcs--country@d
+ ate-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20270101T010000
+SUMMARY:Gary and Deb's Loafer's New Years Eve - Shag\, WCS\, Country
+LOCATION:Roxy's Bar and Grill\, 107 Edinburgh South Dr.\, Cary\, NC\, 27511
+ \, United States\, Triangle
+DESCRIPTION:Gary and Deborah Gibson of the former Loafer's are doing their 
+ annual NYEve event at Roxy's this year as Loafer's waits to reopen at a ne
+ w location. There will be shag dancing and also West Coast and Country. Fa
+ cebook . | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) 
+ | Cost: unknown
+URL:https://www.dancegumbo.com/events/gary-and-debs-of-loafers-new-years-ev
+ e/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-years-eve-contra-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:New Years Eve Contra Dance
@@ -1045,7 +453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-annie-velez--julio-and-mike-s--new-year-s-tropical-gala@date
  -planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20270101T010000
 SUMMARY:Annie Velez\, Julio and Mike's\, New Year's Tropical Gala
@@ -1061,25 +469,8 @@ DESCRIPTION:Mike and Julio who were formerly doing their own event at Bazil
 URL:https://www.dancegumbo.com/events/annie-velez-new-years-tropical-gala/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-gary-and-deb-s-of-loafers--new-years-eve@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20261231T200000
-DTEND;TZID=America/New_York:20270101T010000
-SUMMARY:Gary and Deb's of Loafers\, New Years Eve
-LOCATION:Roxy's Bar and Grill\, 107 Edinburgh South Dr.\, Cary\, NC\, 27511
- \, United States\, Triangle
-DESCRIPTION:Details are TBA but Gary and Deborah Gibson of the former Loafe
- r's are doing their annual NYEve event at Roxy's this year as Loafer's wai
- ts to reopen at a new location. In the past this has been shag and west co
- ast swing dancing. Until further info available you can check with them at
-  919 369-3418 or dcgibson54@gmail.com | Source: Dance Gumbo (Triangle danc
- e aggregator\, next ~7 days) | Cost: unknown
-URL:https://www.dancegumbo.com/events/gary-and-debs-of-loafers-new-years-ev
- e/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-8-count-country-nye-party@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20270101T020000
 SUMMARY:8 Count Country NYE Party
@@ -1095,7 +486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-rhythm-and-shine-new-years-eve-ballroom-dance@date-planning-
  vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20261231T203000
 DTEND;TZID=America/New_York:20270101T000100
 SUMMARY:Rhythm and Shine New Years Eve Ballroom Dance
@@ -1111,7 +502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-america-250-with-alamance-public-libraries---mebane@date-pla
  nning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:America 250 with Alamance Public Libraries - Mebane
@@ -1128,7 +519,7 @@ URL:https://alamancelibraries.libcal.com/event/18129524
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-discover-something-unexpected@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Discover Something Unexpected
@@ -1144,7 +535,7 @@ URL:https://alamancelibraries.libcal.com/event/18129561
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-neighborhood-of-the-traveling-sketchbook@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Neighborhood of the Traveling Sketchbook
@@ -1157,9 +548,22 @@ DESCRIPTION:For adults. Take home and sketch 2 pages in our community sketc
 URL:https://alamancelibraries.libcal.com/event/18140576
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-01-winter-programming-break--bragtown@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Winter Programming Break @Bragtown
+LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
+DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
+ ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
+ anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
+  Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18069991
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-01-restaurants-open-for-dine-in--takeout--and-delivery-on-new-y
  ear-s-day-2027@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270101
 SUMMARY:Restaurants open for dine-in\, takeout\, and delivery on New Year
@@ -1177,7 +581,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-first-day-hikes-in-north-carolina-state-parks@date-planning-
  vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270101
 SUMMARY:First Day Hikes in North Carolina State Parks
@@ -1193,8 +597,24 @@ URL:https://triangleonthecheap.com/free-first-day-hikes-nc-state-parks-new-
  years-day/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-01-bars-open-new-year-s-day-in-the-triangle@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270101
+SUMMARY:Bars open New Year’s Day in the Triangle
+LOCATION:Triangle-wide
+DESCRIPTION:You shouldn’t have any problem finding a bar open on New Year
+ ’s Day in the Triangle\, as lots are open. We’re listing a few below w
+ ho have made a point of noting that they are open Friday\, January 1\, 202
+ 7 — and what they’ve got going on to welcome the new year. We’ll be 
+ adding […] The post Bars open New Year’s Day in the Triangle appeared 
+ first on Triangle on the Cheap . | Source: Triangle on the Cheap | Cost: c
+ heap
+URL:https://triangleonthecheap.com/bars-new-years-day/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-01-41st-kwanzaa-fest-in-durham-jan-1@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T193000
 SUMMARY:41st Kwanzaa Fest in Durham Jan 1
@@ -1209,12 +629,12 @@ DESCRIPTION:The African American Dance Ensemble is hosting the 41st Kwanzaa
 URL:https://triangleonthecheap.com/kwanzaafest/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-raleigh-ecstatic-dance-friday--uufr-sanctuary--3-5-hr-dance@
- date-planning-vault
-DTSTAMP:20261223T173907Z
+UID:2027-01-01-raleigh-ecstatic-dance-friday--uufr-social-hall--3-5-hr-danc
+ e@date-planning-vault
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270101T183000
 DTEND;TZID=America/New_York:20270101T230000
-SUMMARY:Raleigh Ecstatic Dance Friday (UUFR Sanctuary\, 3.5 hr dance)
+SUMMARY:Raleigh Ecstatic Dance Friday (UUFR Social Hall\, 3.5 hr dance)
 LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave.\, Ra
  leigh\, NC\, 27607\, United States\, Triangle
 DESCRIPTION:The dance wave is a form of ecstatic dance characterized as 90 
@@ -1229,38 +649,58 @@ DESCRIPTION:The dance wave is a form of ecstatic dance characterized as 90
 URL:https://www.dancegumbo.com/events/raleigh-ecstatic-dance-2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-move-with-grace-ballroom-practice-party@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T210000
-SUMMARY:Move With Grace Ballroom Practice Party
-LOCATION:Move With Grace Ballroom\, 4015 University Dr\, Durham\, NC\, 2770
- 7\, United States\, Triangle
-DESCRIPTION:Jordan Jewell of Move With Grace Ballroom with a practice party
-   first and third Friday each month. The party is free to all current Mov
- e With Grace students and $15 for guests.  Feel free to bring a snack or 
- dessert to share. Website . | Source: Dance Gumbo (Triangle dance aggregat
- or\, next ~7 days) | Cost: free
-URL:https://www.dancegumbo.com/events/move-with-grace-ballroom-practice-par
- ty-2026-08-07-2026-09-04-2026-10-02-2026-11-06-2026-12-04-2027-01-01/
+UID:2027-01-01-latin-fridays@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270101T220000
+DTEND;TZID=America/New_York:20270102T020000
+SUMMARY:Latin Fridays
+LOCATION:Dirty V\, 301 Glenwood Ave\, Raleigh\, NC\, 27603\, United States\
+ , Triangle
+DESCRIPTION:Dirty V with a mix of Salsa\, Bachata\, Merengue. No cover. Fac
+ ebook. | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | 
+ Cost: unknown
+URL:https://www.dancegumbo.com/events/latin-fridays-2026-12-04-2026-12-11-2
+ 026-12-18-2026-12-25-2027-01-01/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-01-dance-blues-friday@date-planning-vault
-DTSTAMP:20261223T173907Z
-DTSTART;TZID=America/New_York:20270101T190000
-DTEND;TZID=America/New_York:20270101T223000
-SUMMARY:Dance Blues Friday
-LOCATION:Triangle Meeting Space\, 2603 S. Miami Blvd.\, Durham\, NC\, Unite
- d States\, Triangle
-DESCRIPTION:Every 1st and 3rd Friday. Lesson 7-8 PM. Dancing 8-10:30 PM. Ca
- sh\, Venmo\, Zelle\, PayPal only\, $10. $8 students and seniors. Facebook 
- | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: c
- heap
-URL:https://www.dancegumbo.com/events/dance-blues-friday-2027-01-01/
+UID:2027-01-02-nc-state-basketball-tickets-for--7-82---student-for-a-day-de
+ al-jan--2@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270102
+SUMMARY:NC State Basketball Tickets for $7.82 — Student For a Day Deal Ja
+ n. 2
+LOCATION:Triangle-wide
+DESCRIPTION:On Saturday\, January 2\, 2027\, NC State plays Clemson at bask
+ etball at the Lenovo Center at 1 p.m. Students are still on break\, so the
+  Wolfpack needs your support! You have a chance to be a “student for a d
+ ay” and get tickets starting at just $7.82! Get tickets here. For what i
+ t’s worth\, the […] The post NC State Basketball Tickets for $7.82 —
+  Student For a Day Deal Jan. 2 appeared first on Triangle on the Cheap . |
+  Source: Triangle on the Cheap | Cost: cheap
+URL:https://triangleonthecheap.com/nc-state-basketball/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-free-new-year-s-farmers--market-with-eatwell-exchange-at-lak
+ ewood-ymca-jan--2@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270102
+SUMMARY:FREE New Year’s Farmers’ Market with EatWell Exchange at Lakewo
+ od YMCA Jan. 2
+LOCATION:Triangle-wide
+DESCRIPTION:EatWell Exchange is hosting a free produce giveaway on Saturday
+ \, January 2\, 2027\, at Lakewood YMCA\, 2119 Chapel Hill Road\, Durham\, 
+ North Carolina. It will start at 10 a.m. and go until the food is giving a
+ way. Come on out and grab a bag of produce! While supplies last. The givea
+ way is absolutely free. This […] The post FREE New Year’s Farmers’ M
+ arket with EatWell Exchange at Lakewood YMCA Jan. 2 appeared first on Tria
+ ngle on the Cheap . | Source: Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/eatwell-exchange/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270102T090000
 DTEND;TZID=America/New_York:20270102T120000
 SUMMARY:DFM Winter Market
@@ -1279,8 +719,26 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
  1-02/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-the-iron-giant---robot-crafting@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T170000
+SUMMARY:The Iron Giant & Robot Crafting
+LOCATION:Main Children's Programming Room\, Main Library (300 N. Roxboro St
+ )\, Durham
+DESCRIPTION:"You are who you choose to be" - Hogarth Hughes (The Iron Giant
+ \, 1999)\n\nStart the new year off the right way at Durham County Main Lib
+ rary with a special showing of The Iron Giant! This one really has it all\
+ , with plenty of action\, laughs and a deeply emotional finale. But that's
+  not all! During the screening\, we will be constructing wearable robot he
+ ads out of cardboard boxes and other materials. Come join us for a great m
+ ovie and leave with your very own handmade robot head (and maybe a tear o 
+ | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18178038
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-first-saturday-contra@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270102T190000
 DTEND;TZID=America/New_York:20270102T210000
 SUMMARY:First Saturday Contra
@@ -1293,8 +751,180 @@ URL:https://tcdancers.org/new-events/first-saturday-contra-cgk4m-9mfcm-bf3b
  pxerl-mtlej-9ab7h-h543x-rebld
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-02-first-saturday-contra-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270102T190000
+DTEND;TZID=America/New_York:20270102T223000
+SUMMARY:First Saturday Contra Dance
+LOCATION:Carrboro Century Center\, 100 N. Greensboro St.\, Carrboro\, NC\, 
+ United States\, Triangle
+DESCRIPTION:Contra dancing to live music with callers. Check FB page for ba
+ nd and caller. Lesson 7. Dance 7:30-10:30 Suggested donation $10-20. Faceb
+ ook | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cos
+ t: cheap
+URL:https://www.dancegumbo.com/events/first-saturday-contra-dance-2026-08-0
+ 1-2026-09-05-2026-10-03-2026-11-07-2026-12-05-2027-01-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-ritmo-latin-dance-social@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270102T213000
+DTEND;TZID=America/New_York:20270103T020000
+SUMMARY:Ritmo Latin Dance Social
+LOCATION:Move With Grace Ballroom\, 4015 University Dr\, Durham\, NC\, 2770
+ 7\, United States\, Triangle
+DESCRIPTION:DJ Julio "Sabroso" Marrero  with this first Saturday Latin Dan
+ ce.  Lesson 9:30. Dance 10:30-2. There will be guest instructors and perf
+ ormances\, some from out of town. Check the listing for details . Music is
+  a mix of Salsa\, Bachata\, Cha. Door is $20. Facebook Page. | Source: Dan
+ ce Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: moderate
+URL:https://www.dancegumbo.com/events/ritmo-latin-dance-social-2027-01-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-living-arts-dancewave@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T140000
+SUMMARY:Living Arts Dancewave
+LOCATION:Living Arts Collective\, 410 W. Geer St\, Durham\, NC\, 27701\, Un
+ ited States\, Triangle
+DESCRIPTION:Every Sunday Dancewave organized by Living Arts Collective and 
+ Aubrey Griffith-Zill. This is often referred to as Ecstatic Dance\, and so
+ mewhat based on the 5 Rhythms concepts of the late Gabrielle Roth. 90 minu
+ tes of unstructured improvisational dance\, solo or partnered\, usually to
+  recorded music\, occasionally live\, meant for a transcendent experience.
+  Opening and closing circles before and after the dance. Suggested donatio
+ n is $20. Facebook. Website .\n\nDoors 11:00 AM\nOpening Circle 11:45\nDan
+ ce | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost
+ : moderate
+URL:https://www.dancegumbo.com/events/living-arts-dancewave-2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-cdc-evening-swing-dance-with-afternoon-ballroom@date-plannin
+ g-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T220000
+SUMMARY:CDC Evening Swing Dance with Afternoon Ballroom
+LOCATION:Raleigh Elks Lodge\, 5538 Lead Mine Road\, Raleigh\, NC\, 27612\, 
+ United States\, Triangle
+DESCRIPTION:Wesley Boz and Carolina Dance Club pairs up the weekly swing da
+ nce from 6-9:45 PM with an afternoon event from 3-6 PM which on first Sund
+ ays\, as this Sunday\, will be Ballroom dancing. 2nd Sundays are Country\,
+  3rd and 4th Sundays are Workshops. The Swing dance will feature multiple 
+ styles - East Coast Swing\, Lindy Hop\, West Coast Swing\, Country Swing\,
+  Balboa\, Hustle and some dancers favorites - Blues\, Country Two Step\, F
+ oxtrot\, Cha Cha\, and Night Club Two Step.\n\n$15 public $12 CDC members 
+ $10 stu | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) |
+  Cost: cheap
+URL:https://www.dancegumbo.com/events/cdc-evening-swing-dance-with-afternoo
+ n-ballroom-2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-1st-sunday-argentine-tango-practica-and-social@date-planning
+ -vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270103T170000
+DTEND;TZID=America/New_York:20270103T200000
+SUMMARY:1st Sunday Argentine Tango Practica and Social
+LOCATION:Rosecomb Beer Garden\, 1141 Parkside Main St\, Cary\, United State
+ s\, Triangle
+DESCRIPTION:This event is free to attend and open to the public!Free introd
+ uctory lesson if you're new to tango 5-530pOpen practice and social time 5
+ p-8p. Get some food\, grab a beer\, and practice your tango!\n\nNotes abou
+ t the venueTango music may be played sparingly and at a lower dB to respec
+ t the venue’s background music for their clientele. Come ready to hang o
+ ut and get some practice in!\nRosecomb's floor is smoothed cement inside a
+ nd regular cement outside. Bring your practice shoes.\nThe Rosecomb is fam
+ i | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost:
+  free
+URL:https://www.dancegumbo.com/events/109168-2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-sunday-with-sabor-latin-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T220000
+SUMMARY:Sunday with Sabor Latin Dance
+LOCATION:Splits Bar and Lounge\, 403 Glenwood Ave.\, Raleigh\, NC\, United 
+ States\, Triangle
+DESCRIPTION:Lumy Algarin of La Luz Dance with DJ Gringo. Lesson 6 followed 
+ by dance with salsa and bachata. $10 via Venmo before 6 PM and $12 after 6
+  PM. Facebook . | Source: Dance Gumbo (Triangle dance aggregator\, next ~7
+  days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/sunday-with-sabor-latin-dance-2026-12
+ -06-2026-12-13-2026-12-20-2026-12-27-2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-sunday-salsa-social@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270103T183000
+DTEND;TZID=America/New_York:20270103T213000
+SUMMARY:Sunday Salsa Social
+LOCATION:Triangle Meeting Space\, 2603 S. Miami Blvd.\, Durham\, NC\, Unite
+ d States\, Triangle
+DESCRIPTION:Every Sunday Dance. Salsa for dancers (at least 40-60%) with Ba
+ chata (30-50%) and the rest Cha Cha\, Kizomba\, Merengue\, Cumbia. All mus
+ ic for dancers\, not club style. Informal\, no dress code . $10 . $8 for s
+ tudents or active military with ID. Children 16 and under free and welcome
+ . Salsa lesson at 6:30. Dance 7:15-9:30. Children 16 and under welcome and
+  free. Info 919-590-7280\n\nLike the Sunday Salsa Social Page on FB at (1)
+  Sunday Salsa Social | Facebook\n\nBack Studio until further notice at bac
+ k  | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost
+ : cheap
+URL:https://www.dancegumbo.com/events/sunday-salsa-social-2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-oak-city-country-swing-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270103T193000
+DTEND;TZID=America/New_York:20270103T230000
+SUMMARY:Oak City Country Swing Dance
+LOCATION:Roxy's Bar and Grill\, 107 Edinburgh South Dr.\, Cary\, NC\, 27511
+ \, United States\, Triangle
+DESCRIPTION:Oak City Country Swing hosts a social dance at the Roxy's Bar a
+ nd Grill (formerly called the Hangout) in Cary every Sunday with an hour b
+ eginner Country Swing lesson at 7:30 PM followed by social dancing until 1
+ 1 PM. No outside drink containers including water. $10 at the door. | Sour
+ ce: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/oak-city-country-swing-dance-2027-01-
+ 03/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-winter-programming-break--bragtown@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Winter Programming Break @Bragtown
+LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
+DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
+ ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
+ anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
+  Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18069992
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-winter-reading-challenge---southwest-regional-library@date-p
+ lanning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Winter Reading Challenge @ Southwest Regional Library!
+LOCATION:Southwest Regional - Children's Area\, Southwest Regional Library 
+ (3605 Shannon Rd)\, Durham
+DESCRIPTION:January 4th-30th\, 2027\n\nStart 2027 with a reading challenge!
+  Cozy up & read books to win prizes. This reading program is for all ages\
+ , from babies to adults. \n\nHow to participate:\n\n\n	\n	Come pick up you
+ r bingo sheet & a free book at the Children's desk or Information desk at 
+ Southwest Regional Library. \n	\n	\n	Read books that fall into the bingo c
+ ard categories. (Librarians can recommend books for you!)\n	\n	\n	Once you
+  have a bingo\, bring your sheet back for a small prize and an entry into 
+ our grand  | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18319025
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-04-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270104T170000
 DTEND;TZID=America/New_York:20270104T190000
 SUMMARY:Weekday Carillon Recital
@@ -1310,8 +940,193 @@ DESCRIPTION:Each weekday at 5:00 p.m.\, a Duke Chapel carillonneur plays a
 URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-04-adventures-in-crafting--snowy-owl-pinecones@date-planning-va
+ ult
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T170000
+DTEND;TZID=America/New_York:20270104T180000
+SUMMARY:Adventures in Crafting: Snowy owl pinecones
+LOCATION:Southwest Regional - Children's Programming Room\, Southwest Regio
+ nal Library (3605 Shannon Rd)\, Durham
+DESCRIPTION:School-age kids (K-5th grade) are encouraged to join Ms. Abbie 
+ in the children’s programming room for a different craft each session! T
+ his session we'll be making snowy owl pinecones. Registration required!\n\
+ nIf you have questions about accessibility\, program stimulation levels\, 
+ and/or need disability accommodations\, please contact us at (919) 560-859
+ 2. | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/17809996
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-tabletop-troupe---board-games---card-games@date-planning-vau
+ lt
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T170000
+DTEND;TZID=America/New_York:20270104T183000
+SUMMARY:Tabletop Troupe - Board Games & Card Games
+LOCATION:South Regional - Children's Programming Room\, South Regional Libr
+ ary (4505 S. Alston Ave)\, Durham
+DESCRIPTION:This program is intended for tweens and teens\, aged 9-18. Meet
+ s each Monday!\n\nJoin us for casual gaming sessions with other card and b
+ oard game fans at the South Regional Library! Play your favorite board gam
+ es or discover something new - we'll have a variety of options available t
+ o enjoy. Bring a friend\, meet fellow gamers\, and join the fun!\n\nRegist
+ ration is optional and is only needed if you'd like to receive a reminder 
+ email.\n\nQuestions? Feel free to reach out to our program facilitators: A
+ ma | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/calendar/14288/tabletoptroupe
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-heartfulness-meditation@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T194500
+SUMMARY:Heartfulness Meditation
+LOCATION:Southwest Regional - Children's Programming Room\, Southwest Regio
+ nal Library (3605 Shannon Rd)\, Durham
+DESCRIPTION:Heartfulness meditation practice is a simple and effective way 
+ to integrate meditation into our daily lives. The Heartfulness technique s
+ hows us how to gently turn our attention toward our hearts and experience 
+ that inner presence for ourselves. There will be a brief introduction and 
+ instruction\, followed by a guided relaxation\, leading into a silent hear
+ t-centered meditation. Sessions are conducted by a certified Heartfulness 
+ meditation instructor and open to everyone over the age of 15. No pri | So
+ urce: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/17932300
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-down-south-shuffle-presents-line-dancing-with-nykki@date-pla
+ nning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T203000
+SUMMARY:Down South Shuffle presents Line Dancing with Nykki
+LOCATION:Southwest Meeting Room\, Southwest Regional Library (3605 Shannon 
+ Rd)\, Durham
+DESCRIPTION:A perfect combination of fun and fitness! Great for beginners\,
+  this class introduces students to basic dance steps and choreography whil
+ e moving to a variety of music.\n\nRegistration is not required. For more 
+ information call the Southwest Regional Library Information Desk at 919.56
+ 0.8593. | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/17236871
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-red-rock-west@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T203000
+SUMMARY:RED ROCK WEST
+LOCATION:Main Auditorium\, Main Library (300 N. Roxboro St)\, Durham
+DESCRIPTION:Start the new year off with a screening of the Nic Cage film no
+  one has ever seen\, however it is considered one of his best performances
+ ! Join the Nic Cage Film Discussion Group on Tuesday January 5th for a dis
+ cussion on the film! \n\n\n\nRed Rock West is a 1993 American independent 
+ crime thriller film directed by John Dahl. The neo-Western and neo-noir fi
+ lm stars Nicolas Cage\, Dennis Hopper\, Lara Flynn Boyle and J. T. Walsh. 
+ Its plot focuses on a Texas drifter (Cage) who is mistaken for a hitman (H
+  | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/17243873
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-lac-contact-improv-jam--open-movement@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T210000
+SUMMARY:LAC Contact Improv Jam (Open Movement)
+LOCATION:Living Arts Collective\, 410 W. Geer St\, Durham\, NC\, 27701\, Un
+ ited States\, Triangle
+DESCRIPTION:\nLiving Arts Collective jams seek to create a SAFE\, FRIENDLY
+ \, and CONSCIOUS container for exploring Contact Improvisation through ope
+ n jamming.\n\nAubrey &amp\; Bru Roze\, Toni Craige\, Anna Whitaker\, Len F
+ oyle\, Emma Little\, Ray Schwartz\, and a rotation of other teachers will 
+ be hosting the space. Sound will vary ~ some jams will be without music\, 
+ some may have a bit of ambient recorded music\, and some have musicians to
+  jam with us. Some jams will have a guided warm-up. See the details upon o
+ nline re | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) 
+ | Cost: cheap
+URL:https://www.dancegumbo.com/events/lac-contact-improv-jam-open-movement-
+ 2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-mambo-mondays-at-westwood@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T230000
+SUMMARY:Mambo Mondays at Westwood
+LOCATION:Westwood Cocktail Bar\, 518 W Jones St.\,  Raleigh\, NC\,  27603 \
+ , United States\, Triangle
+DESCRIPTION:Every Monday\, Salsa only event. Beginner Lesson at 7-7:30 then
+  dancing until 11. No charge at this point Facebook . | Source: Dance Gumb
+ o (Triangle dance aggregator\, next ~7 days) | Cost: free
+URL:https://www.dancegumbo.com/events/mambo-mondays-at-westwood-2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-waltz-plus@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270104T193000
+DTEND;TZID=America/New_York:20270104T204500
+SUMMARY:Waltz Plus
+LOCATION:Seymour Center\, 2551 Homestead Rd.\, Chapel Hill\, NC\, United St
+ ates\, Triangle
+DESCRIPTION:First Monday Waltzing with Live music by Scandomonium. Organize
+ d by Bill McMahon ( billm0113@aol.com ) Free. Seymour Center is the Orange
+  Country Senior Center in Chapel Hill. People of all ages and abilities we
+ lcome. | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | 
+ Cost: free
+URL:https://www.dancegumbo.com/events/waltz-plus-2026-02-02-2026-03-02-2026
+ -04-06-2026-05-04-2026-06-01-2026-07-06-2026-08-03-2026-09-07-2026-10-05-2
+ 026-11-02-2026-12-07-2027-01-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-winter-programming-break--bragtown@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Winter Programming Break @Bragtown
+LOCATION:Bragtown Branch Library (3200 Dearborn Dr)\, Durham
+DESCRIPTION:As the Bragtown's Staff prepare for 2027\, there will be no tra
+ ditional programs beginning Monday\, December 21\, 2026 through Friday\, J
+ anuary 22\, 2027.\n\nAll regular programs will resume January 25\, 2027. |
+  Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18069993
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-winter-reading-challenge---southwest-regional-library@date-p
+ lanning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Winter Reading Challenge @ Southwest Regional Library!
+LOCATION:Southwest Regional - Children's Area\, Southwest Regional Library 
+ (3605 Shannon Rd)\, Durham
+DESCRIPTION:January 4th-30th\, 2027\n\nStart 2027 with a reading challenge!
+  Cozy up & read books to win prizes. This reading program is for all ages\
+ , from babies to adults. \n\nHow to participate:\n\n\n	\n	Come pick up you
+ r bingo sheet & a free book at the Children's desk or Information desk at 
+ Southwest Regional Library. \n	\n	\n	Read books that fall into the bingo c
+ ard categories. (Librarians can recommend books for you!)\n	\n	\n	Once you
+  have a bingo\, bring your sheet back for a small prize and an entry into 
+ our grand  | Source: Durham County Library | Cost: free
+URL:https://durhamcountylibrary.libcal.com/event/18319026
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-dhvi-special-lecture---robert-seder--md--from-the-vrc@date-p
+ lanning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270105T110000
+DTEND;TZID=America/New_York:20270105T130000
+SUMMARY:DHVI Special Lecture - Robert Seder\, MD\, from the VRC
+LOCATION:Hock Plaza Auditorium\, Durham
+DESCRIPTION:Please plan to join us on Jan. 5th at 11am at Hock Auditorium i
+ n Hock Plaza for a special lecture by Robert Seder\, MD\, Senior Investiga
+ tor\, Cellular Immunology Sector\, NIAID/VRC. Talk Title: Spatiotemporal d
+ ynamics of adoptively transferred stem-like T cells in the tumor microenvi
+ ronment following vaccination. | Source: Duke University Events (universit
+ y-wide\, all categories) | Cost: unknown
+URL:https://calendar.duke.edu/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T190000
 SUMMARY:Weekday Carillon Recital
@@ -1327,8 +1142,113 @@ DESCRIPTION:Each weekday at 5:00 p.m.\, a Duke Chapel carillonneur plays a
 URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-coaches-corner-with-north-carolina-state-representative-levo
+ n-barnes@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T193000
+SUMMARY:Coaches Corner with North Carolina State Representative LeVon Barne
+ s
+LOCATION:Mebane Public Library\, Mebane Public Library\, Mebane
+DESCRIPTION:For Adults. Join North Carolina State Representative LeVon Barn
+ es to talk about his role as a state representative and answer your questi
+ ons on how our State Representatives serve Alamance County. For more infor
+ mation\, call 919-563-6431. Reservations are recommended. | Source: Mebane
+  Public Library (LibCal) | Cost: free
+URL:https://alamancelibraries.libcal.com/event/18331838
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-in-the-mood-wcs-tuesday-triples@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270105T183000
+DTEND;TZID=America/New_York:20270105T213000
+SUMMARY:In the Mood WCS Tuesday Triples
+LOCATION:Five Points Center for Active Adults\, 2000 Noble Road\, Raleigh\,
+  NC\, United States\, Triangle
+DESCRIPTION:In the Mood to Dance hosts a weekly West Coast Swing Social fol
+ lowing a 45 minute class (newcomer to intermediate). 6:30 PM to 9:30 PM. $
+ 10 class\, $15 social\, $20 both. | Source: Dance Gumbo (Triangle dance ag
+ gregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/itmtd-wcs-tuesday-triples-2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-8-count-country-dance--swing-201-lesson--tuesdays@date-plann
+ ing-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T220000
+SUMMARY:8 Count Country Dance (Swing 201 Lesson) Tuesdays
+LOCATION:South Line Brewing Company Apex\, 2141 E Williams Street\, Apex\, 
+ NC\, 27539\, United States\, Triangle
+DESCRIPTION:Melody and Doug of 8 Count Country sponsoring social dances. Co
+ untry Swing 201 Lesson on Tuesdays. Country Swing 101/102 and Country Line
+  Dance Lesson on Wednesdays. Facebook.\nTIMES:7 pm - 8 pm - Country Swing 
+ 201 Dance Lesson (not for total beginners)\n8 - 10 pm - Social Dancing (Sw
+ ing and Line)\n-----\n$10 for both lesson and social dancing. Pay cash or 
+ Venmo at the door.\nSocial dancing will include a mixed playlist of line d
+ ance songs and partner dancing.\nConcessions available\; no outside food o
+  | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: 
+ cheap
+URL:https://www.dancegumbo.com/events/8-count-country-dance-swing-lesson-we
+ dnesdays-in-new-hill-2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-back-studio-stomp---lindy-and-balboa-swing-dance@date-planni
+ ng-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270105T193000
+DTEND;TZID=America/New_York:20270105T223000
+SUMMARY:Back Studio Stomp – Lindy and Balboa Swing Dance
+LOCATION:Triangle Meeting Space\, 2603 S. Miami Blvd.\, Durham\, NC\, Unite
+ d States\, Triangle
+DESCRIPTION:Dee Mathews hosts a weekly Tuesday swing dance featuring Lindy 
+ and Balboa. Lesson 7:30-8:30 PM with dance following to 10:30. The lessons
+  may be part of a series so check the link to see if it is doable as a wal
+ k in. Suggested price $10 dance only. $15 Lesson and Dance\, but it is pay
+ -as-you-can. Usually posted in TSDS  | Source: Dance Gumbo (Triangle danc
+ e aggregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/back-studio-stomp-lindy-and-balboa-sw
+ ing-dance-2026-01-06-2026-01-13-2026-01-20-2026-01-27-2026-02-03-2026-02-1
+ 0-2026-02-17-2026-02-24-2026-03-03-2026-03-10-2026-03-17-2026-03-24-2026-0
+ 3-29-2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-tuesday-salsa-after-work-latin-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270105T211500
+DTEND;TZID=America/New_York:20270106T000000
+SUMMARY:Tuesday Salsa After Work Latin Dance
+LOCATION:Carmen's Cuban Cafe\, 108 Factory Shops Rd\, Morrisville\, NC\, Un
+ ited States\, Triangle
+DESCRIPTION:Mambo Dinamico and Betto Herrera with a weekly Latin Dance with
+  Salsa and Bachata. Dance starts at 9:15. $7. Website . | Source: Dance Gu
+ mbo (Triangle dance aggregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/tuesday-salsa-after-work-latin-dance-
+ 2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-feast-of-the-epiphany-at-st--ambrose-episcopal-church-in-ral
+ eigh-on-jan--6---candlelight-service--bonfire-and-twelfth-night-reception@
+ date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270106
+SUMMARY:Feast of the Epiphany at St. Ambrose Episcopal Church in Raleigh on
+  Jan. 6 — candlelight service\, bonfire and Twelfth Night reception
+LOCATION:Triangle-wide
+DESCRIPTION:St. Ambrose Episcopal Church\, 813 Darby Street\, Raleigh\, Nor
+ th Carolina\, is hosting Feast of the Epiphany on Wednesday\, January 6\, 
+ 2027\, at 6 p.m. The community is invited to this free event. Experience a
+  candlelight service of spirituals and lessons\, followed by a bonfire and
+  Twelfth Night Reception to crown the Monarch of Epiphany. The post Feast 
+ of the Epiphany at St. Ambrose Episcopal Church in Raleigh on Jan. 6 — c
+ andlelight service\, bonfire and Twelfth Night reception appeared first on
+  Tri | Source: Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/epiphany-st-ambrose-episcopal-church/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-06-created-equal@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270501
 SUMMARY:Created Equal
@@ -1345,8 +1265,42 @@ DESCRIPTION:An exhibition featuring original works of art by students in Ra
 URL:https://calendar.duke.edu/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-06-wednesday-shag-night@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T000000
+DTEND;TZID=America/New_York:20270106T000000
+SUMMARY:Wednesday Shag Night
+LOCATION:Roxy's Bar and Grill\, 107 Edinburgh South Dr.\, Cary\, NC\, 27511
+ \, United States\, Triangle
+DESCRIPTION:Gary and Deb Gibson of the former Loafers will be doing a shag 
+ night on Wednesdays\, until they find a new club\, date unknown. $10. Face
+ book . | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | 
+ Cost: cheap
+URL:https://www.dancegumbo.com/events/wednesday-shag-night-2026-12-16-2026-
+ 12-23-2026-12-30-2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-reflect-and-connect---catching-our-breath-in-a-busy-season@d
+ ate-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T140000
+SUMMARY:Reflect and Connect:  Catching Our Breath in a Busy Season
+LOCATION:None\, Durham
+DESCRIPTION:The winter holiday season can be a busy\, stressful\, and isola
+ ting time for many. Personal Assistance Service (PAS) is hosting four 1-ho
+ ur "Reflect and Connect" sessions that will use guided reflection and writ
+ ing prompts as a means of reducing stress and creating a stronger sense of
+  connection with yourself and others.\n\n - Are you looking for a place to
+  step away from personal or work stress (or both!)?  \n - Need a break fro
+ m the pressures (and joys!) of winter holiday preparation?  \n - Looking  
+ | Source: Duke University Events (university-wide\, all categories) | Cost
+ : unknown
+URL:https://calendar.duke.edu/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-06-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270106T130000
 DTEND;TZID=America/New_York:20270106T150000
 SUMMARY:Organ Demonstration
@@ -1363,7 +1317,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270106T170000
 DTEND;TZID=America/New_York:20270106T190000
 SUMMARY:Weekday Carillon Recital
@@ -1379,26 +1333,163 @@ DESCRIPTION:Each weekday at 5:00 p.m.\, a Duke Chapel carillonneur plays a
 URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-06-iseps-q-a-session-on-graduate-certificates---fellowships@dat
+ e-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T170000
+DTEND;TZID=America/New_York:20270106T190000
+SUMMARY:ISEPS Q&A Session on Graduate Certificates & Fellowships
+LOCATION:None\, Durham
+DESCRIPTION:Join us for the Information Science & Engineering for the Publi
+ c Sector (ISEPS) Q&A session on January 6\, 2027. We welcome faculty\, fel
+ lows\, and graduate/professional certificate students already involved in 
+ ISEPS\, as well as those interested in joining. \n\nThis will be an opport
+ unity to connect\, discuss upcoming activities in the spring\, and answer 
+ questions about the certificate\, fellowships\, and ways to participate. W
+ e would also welcome your ideas for continuing to build our ISEPS communit
+ y. | Source: Duke University Events (university-wide\, all categories) | C
+ ost: unknown
+URL:https://calendar.duke.edu/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-retro-rhythm-wednesday-night-hop@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T214500
+SUMMARY:Retro Rhythm Wednesday Night Hop
+LOCATION:Cary Arts Center\, 101 Dry Ave\, Cary\, NC\, 27511\, United States
+ \, Triangle
+DESCRIPTION:\nJoel and Jackie Plys of Retro Rhythm with a weekly swing danc
+ e following classes. Featuring swing music of the 1920-1960s. Facebook\n\n
+ 6:30-7:15pm = rotate through Beginner series for Balboa\, Lindy\, &amp\; C
+ harleston\n\n\n7:15-8:00pm = our continued Intermediate series where we mi
+ x all Swing Era dances\n\n\n8:00-8:30 = Beginner 6-count lesson = new figu
+ res and footwork every week\n\n\n8:30-9:45 = DJ Social Dancing\n\n\nCreate
+  a RecTrac account to make it very quick and easy to register for those we
+ ekly social | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 day
+ s) | Cost: cheap
+URL:https://www.dancegumbo.com/events/retro-rhythm-wednesday-night-hop-2027
+ -01-06/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-06-meet-me-at-the-library--community-discussions@date-planning-
  vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T193000
 SUMMARY:Meet Me at the Library: Community Discussions
 LOCATION:Mebane Public Library\, Mebane Public Library\, Mebane
-DESCRIPTION:\na {\n    text-decoration: none\;\n    color: #464feb\;\n}\ntr
-  th\, tr td {\n    border: 1px solid #e6e6e6\;\n}\ntr th {\n    background
- -color: #f5f5f5\;\n}\n\n\n\nFor Adults. Connect with leaders making a diff
- erence in our community through this ongoing series highlighting local gov
- ernment and community organizations. This month\, Sean Ewing will discuss 
- his role as a County Commissioner\, the responsibilities of the Board of C
- ommissioners\, and how local government serves Alamance County residents. 
- For more inform | Source: Mebane Public Library (LibCal) | Cost: free
+DESCRIPTION:For Adults. Connect with leaders making a difference in our com
+ munity through this ongoing series highlighting local government and commu
+ nity organizations. This month\, Sean Ewing will discuss his role as a Cou
+ nty Commissioner\, the responsibilities of the Board of Commissioners\, an
+ d how local government serves Alamance County residents. For more informat
+ ion\, call 919-563-6431. Reservations are recommended. | Source: Mebane Pu
+ blic Library (LibCal) | Cost: free
 URL:https://alamancelibraries.libcal.com/event/18092537
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-06-pullen-ballroom-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T210000
+SUMMARY:Pullen Ballroom Dance
+LOCATION:Pullen Community Center\, 408 Ashe Ave.\, Raleigh\, NC\, United St
+ ates\, Triangle
+DESCRIPTION:Longstanding event by Pullen Dance with ballroom\, swing\, and 
+ occasional line dance. Mostly DJ events but occasional live band. $5. More
+  if a live band event.  Website . | Source: Dance Gumbo (Triangle dance a
+ ggregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/pullen-ballroom-dance-2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-cajun-or-honkytonk-dance-with-live-bands@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T213000
+SUMMARY:Cajun or Honkytonk Dance with Live Bands
+LOCATION:Lapin Bleu\, 106-A N. Graham St.\, Chapel Hill\, NC\, United State
+ s\, Triangle
+DESCRIPTION:Dancing to a live band every Wednesday\, except for the last We
+ dnesday of the month  (and in months where there are 5 Wednesdays their w
+ ill be dancing on the 4th but not the 5th). Their Last Wednesday features 
+ Jazz. The bands are mostly Cajun\, but often Honkytonk bands. For Cajun th
+ ere is sometimes a lesson often at 7. Band Plays 7:30-9:30. Free. Pass the
+  hat. Colorful bar. Dancing always present - small dance space. Perry Haal
+ and organizes the event and plays with most of the Cajun configuration | S
+ ource: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: free
+URL:https://www.dancegumbo.com/events/cajun-or-honkytonk-dance-with-live-ba
+ nds-2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-wednesday-ecstatic-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T193000
+DTEND;TZID=America/New_York:20270106T210000
+SUMMARY:Wednesday Ecstatic Dance
+LOCATION:Unity Center of Peace\, 8800 Seawell School Rd.\, Chapel Hill\, NC
+ \, 27516\, United States\, Triangle
+DESCRIPTION:Scott Campbell organizes a weekly Ecstatic Dance. For those new
+  to this form of dance the suggestion is to come at 7:30 for introduction.
+  Ecstatic Dance are typically 80-90 minutes of uninterrupted music and imp
+ rovisational meditative dance\, often based on the 5 Rhythms ideas of the 
+ late Gabrielle Roth 5Rhythms Suggested Donation is $10. Facebook . | Sourc
+ e: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/wednesday-ecstatic-dance-2026-10-14-2
+ 026-10-21-2026-10-28-2026-11-04-2026-11-11-2026-11-18-2026-11-25-2026-12-0
+ 2-2026-12-09-2026-12-16-2026-12-23-2026-12-30-2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-the-swing-space-wednesday-west-coast-swing-social@date-plann
+ ing-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T203000
+DTEND;TZID=America/New_York:20270106T223000
+SUMMARY:The Swing Space Wednesday West Coast Swing Social
+LOCATION:Triangle Meeting Space\, 2603 S. Miami Blvd.\, Durham\, NC\, Unite
+ d States\, Triangle
+DESCRIPTION:Ryan Boz of Carolina Dance Club is hosting a weekly West Coast 
+ Swing Social on Wednesday's following classes. Included in some of the cur
+ rent class series\, $10 for those not registered in a class series or mont
+ hly pass. Check the Swing Space website for class schedules and details. T
+ riangle Dance Studios. | Source: Dance Gumbo (Triangle dance aggregator\, 
+ next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/the-swing-space-wednesday-west-coast-
+ swing-social-2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-annie-velez-latin-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270106T203000
+DTEND;TZID=America/New_York:20270107T000000
+SUMMARY:Annie Velez Latin Dance
+LOCATION:Cuya Cocktail Bar at Cortez Seafood\, 413 Glenwood Ave. \, Raleigh
+ \, NC \, United States\, Triangle
+DESCRIPTION:Annie Velez with a social at Cuya. Lesson 8:30. Dancing 9 to  
+ 12 MN. $10 before 10P then $15 door. Facebook . | Source: Dance Gumbo (Tri
+ angle dance aggregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/annie-velez-latin-dance-2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-groove-night-at-the-boot-room-in-durham--live-music-by-boost
+ -on-jan--7@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270107
+SUMMARY:Groove Night at The Boot Room in Durham: Live music by Boost on Jan
+ . 7
+LOCATION:Triangle-wide
+DESCRIPTION:The Boot Room\, 2501 University Drive\, Durham\, North Carolina
+ \, is hosting Groove Night on Thursday\, January 7\, 2027\, at 7 p.m. Enjo
+ y live music from Boost\, a band from Chapel Hill that plays reggae\, Afro
+ -Cuban and soca rhythms. This is a free event. The post Groove Night at Th
+ e Boot Room in Durham: Live music by Boost on Jan. 7 appeared first on Tri
+ angle on the Cheap . | Source: Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/boot-room-durham/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-07-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270107T130000
 DTEND;TZID=America/New_York:20270107T150000
 SUMMARY:Organ Demonstration
@@ -1415,7 +1506,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-staff-use@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
 SUMMARY:Staff use
@@ -1425,7 +1516,7 @@ URL:https://alamancelibraries.libcal.com/event/18059701
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T190000
 SUMMARY:Weekday Carillon Recital
@@ -1441,8 +1532,95 @@ DESCRIPTION:Each weekday at 5:00 p.m.\, a Duke Chapel carillonneur plays a
 URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-07-raleigh-ecstatic-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T220000
+SUMMARY:Raleigh Ecstatic Dance
+LOCATION:Unitarian Universalist Fellowship of Raleigh\, 3313 Wade Ave.\, Ra
+ leigh\, NC\, 27607\, United States\, Triangle
+DESCRIPTION:The dance wave is a form of ecstatic dance characterized as 90 
+ minutes of speechless improvisational dance based somewhat on the 5 Rhythm
+ s Ecstatic Dance concept of Gabrielle Roth. This can be either solo dancin
+ g\, partner dancing\, contact improvisation\, or ad lib group. The experie
+ nce can be meditative or spiritually oriented for some individuals. Dancer
+ s of all ages are welcome and there typically is no talking during the dan
+ ce. Dance opening circle begins somewhere between 6:30 to 8 PM dependi | S
+ ource: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: chea
+ p
+URL:https://www.dancegumbo.com/events/raleigh-ecstatic-dance-2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-noche-de-fuego-latin-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T235900
+SUMMARY:Noche de Fuego Latin Dance
+LOCATION:Dave and Buster's\, 1111 Walnut St.\, Cary\, NC\, 27511 \, United 
+ States\, Triangle
+DESCRIPTION:RickeyReelz with an every Thursday dance. Salsa\, Bachata\, and
+  more. $10 before 9. Facebook . | Source: Dance Gumbo (Triangle dance aggr
+ egator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/noche-de-fuego-latin-dance-2026-02-12
+ -2026-02-19-2026-02-26-2026-03-05-2026-03-12-2026-03-19-2026-03-26-2026-04
+ -02-2026-04-09-2026-04-16-2026-04-23-2026-04-30-2026-05-07-2026-05-14-2026
+ -31-2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-rdu-zouk-thursday-social@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270107T200000
+DTEND;TZID=America/New_York:20270107T230000
+SUMMARY:RDU Zouk Thursday Social
+LOCATION:Durham Friends Meeting\, 404 Alexander Ave.\, Durham\, NC\, 27705\
+ , United States\, Triangle
+DESCRIPTION:RDU Zouk hosts a Thursday social from 9-11 pm. This is often pr
+ eceded by workshops or classes from 8-9 pm or 7-9 pm at additional charge.
+  The cost is typically $8 social only\, $15 class only\, $20 class and soc
+ ial\, or $65 class and social 4 week series.  Sometimes there is a practi
+ ca from 8-9 pm if there are no classes that is included in the admit\, but
+  when there are classes it would be extra. Check Facebook for any classes\
+ , practica and times and prices. | Source: Dance Gumbo (Triangle dance agg
+ regator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/rdu-zouk-thursday-social-2-2027-01-07
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-argentine-tango-thursday-practica@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270107T201500
+DTEND;TZID=America/New_York:20270107T224500
+SUMMARY:Argentine Tango/Thursday Practica
+LOCATION:Triangle Meeting Space\, 2603 S. Miami Blvd.\, Durham\, NC\, Unite
+ d States\, Triangle
+DESCRIPTION:Rotating cast of DJs. $10 cover charge. Upstairs studio\, TDS. 
+ 8:15 to 10:45 pm every Thursday. Tango Calendar . triangletangueros.com | 
+ Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: che
+ ap
+URL:https://www.dancegumbo.com/events/argentine-tango-thursday-practica-202
+ 6-02-05-2026-02-12-2026-02-19-2026-02-26-2026-03-05-2026-03-12-2026-03-19-
+ 2026-03-26-2026-04-02-2026-04-09-2026-04-16-2026-04-23-2026-04-30-2026-05-
+ 0-31-2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-annie-velez-underground-latin-social@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270107T203000
+DTEND;TZID=America/New_York:20270107T235900
+SUMMARY:Annie Velez Underground Latin Social
+LOCATION:Weldon Mills Distillery\, 300E. Main St. \, Durham\, NC\, 27701\, 
+ United States\, Triangle
+DESCRIPTION:Every Thursday Social with Salsa and Bachata. $15. Free parking
+  next to venue. Facebook . | Source: Dance Gumbo (Triangle dance aggregato
+ r\, next ~7 days) | Cost: moderate
+URL:https://www.dancegumbo.com/events/annie-velez-underground-latin-social-
+ 2-2026-03-05-2026-03-12-2026-03-19-2026-03-26-2026-04-02-2026-04-09-2026-0
+ 4-16-2026-04-23-2026-04-30-2026-05-07-2026-05-14-2026-05-21-2026-05-28-202
+ 6-31-2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270108T170000
 DTEND;TZID=America/New_York:20270108T190000
 SUMMARY:Weekday Carillon Recital
@@ -1458,8 +1636,28 @@ DESCRIPTION:Each weekday at 5:00 p.m.\, a Duke Chapel carillonneur plays a
 URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-triangle-singles-dance-social@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270108T183000
+DTEND;TZID=America/New_York:20270108T210000
+SUMMARY:Triangle Singles Dance Social
+LOCATION:Pullen Park Community Center\, 408 Ashe Ave\, Raleigh\, NC\, Unite
+ d States\, Triangle
+DESCRIPTION:Triangle Singles holds a monthly dance on the 2nd Friday of the
+  month. The Facebook page notes "Triangle Singles Club invites mature sing
+ les and married couples to join us for social activities"\n\nDJ Dances inc
+ lude swing\, shag\, country 2 step\, nightclub 2 step\, hustle\, cha cha\,
+  waltz\, freestyle\, slow and line dancing. Music is a mix of 60’s\, 70
+ s and 80’s and current music. $10 members\, $13 non-members.\n\nCheck 
+ Facebook pages for more information. https://www.facebook.com/trianglesing
+ lesdanceclub/ | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 d
+ ays) | Cost: cheap
+URL:https://www.dancegumbo.com/events/triangle-singles-mixed-dance-social-2
+ -2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-second-friday-contra@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T210000
 SUMMARY:Second Friday Contra
@@ -1471,26 +1669,149 @@ DESCRIPTION:Band: The Rhythm Blazers (Jim Roberts\, David DiGiuseppe\, and
 URL:https://tcdancers.org/new-events/2027-01-08/second-friday-contra
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-09-mlk-day--celebrating-the-legacy-through-the-arts-in-durham-j
- an--9@date-planning-vault
-DTSTAMP:20261223T173907Z
+UID:2027-01-08-apex-community-family-square-and-contra-dances@date-planning
+ -vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T210000
+SUMMARY:Apex Community Family Square and Contra Dances
+LOCATION:Halle Cultural Arts Center\, 237 N. Salem St.\, Apex\, NC\, 27502\
+ , United States\, Triangle
+DESCRIPTION:This is a family centered dance\, monthly on various Fridays\,
+  with several types of called dances- squares\, English country\, contra\
+ , rounds etc. to live bands.\n7:00 - 9:00PM $2 Geared for children and fam
+ ilies. No experience needed. Connie Carringer will teach and call.\n2027 B
+ and ScheduleFriday\, January 8th - Carolina Cat WranglersFriday\, February
+  5th - Salt-Glaze String BandFriday\, March 12th - Doctor O'Connell's Coun
+ try Dance OrchestraFriday\, April 16th - Carolina Cat WranglersFriday\, Ma
+ y 21st | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | 
+ Cost: cheap
+URL:https://www.dancegumbo.com/events/apex-community-family-square-and-cont
+ ra-dances/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-carolina-crew-line-dance-party@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:Carolina Crew Line Dance Party
+LOCATION:Mystic Farm and Distillery\, 1212 N. Mineral Springs Rd.\, Durham\
+ , NC\, 27703\, United States\, Triangle
+DESCRIPTION:Sue Jennings and Carolina Crew Line Dance  hosting a second Fr
+ iday event at Mystic Distillery. Country line dancing with and without ins
+ truction. Must  purchase in advance. $20. Under 18 free. Facebook and tix
+ .  | Source: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cos
+ t: moderate
+URL:https://www.dancegumbo.com/events/carolina-crew-line-dance-party-2027-0
+ 1-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-tcd-second-friday-contra-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270108T193000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:TCD Second Friday Contra Dance
+LOCATION:Triangle
+DESCRIPTION:Triangle Country Dancers has a second Friday dance at Carrboro 
+ Century Center and a 4th Friday at Reality Center. Live Band and caller ca
+ n be accessed at website link following. Lesson at 7:30. Dance 8-11. $10-3
+ 0 sliding scale  Website  Facebook | Source: Dance Gumbo (Triangle dance
+  aggregator\, next ~7 days) | Cost: cheap
+URL:https://www.dancegumbo.com/events/tcd-second-friday-contra-dance-2027-0
+ 1-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-la-luz-salsa-and-bachata-night@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270108T210000
+DTEND;TZID=America/New_York:20270109T013000
+SUMMARY:La Luz Salsa and Bachata Night
+LOCATION:Dior Lounge\, 226 Fayetville St.\, Raleigh\, NC\, 27601\, United S
+ tates\, Triangle
+DESCRIPTION:Every first and second Friday at Dior. Lumy Algarin of La Luz D
+ ance with an event of Salsa\, Bachata and Latin Mix. $15. Facebook . | Sou
+ rce: Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: modera
+ te
+URL:https://www.dancegumbo.com/events/la-luz-salsa-and-bachata-night-2-2026
+ -12-11-2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-la-raiz-cuban-and-dominican-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270108T213000
+DTEND;TZID=America/New_York:20270109T010000
+SUMMARY:La Raiz Cuban and Dominican Dance
+LOCATION:Carmen's Cuban Cafe\, 108 Factory Shops Rd\, Morrisville\, NC\, Un
+ ited States\, Triangle
+DESCRIPTION:Cokie Young and Palenke Dance with a social emphasizing Dominic
+ an and Cuban dance forms or as described: "Bachata\, merengue\, timba\, so
+ n montuno/ ”salsa” + a splash of dembow &amp\; reparto". Rueda lesson 
+ at 9:30 then dance to 1:30 AM. Advance $13. Door $15. Facebook . | Source:
+  Dance Gumbo (Triangle dance aggregator\, next ~7 days) | Cost: moderate
+URL:https://www.dancegumbo.com/events/la-raiz-cuban-and-dominican-dance-202
+ 7-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-emancipation-day-breakfast--hush-harbors---finding-sacred-sp
+ aces-in-times-of-trouble@date-planning-vault
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270109
-SUMMARY:MLK Day: Celebrating the Legacy Through the Arts in Durham Jan. 9
+SUMMARY:Emancipation Day Breakfast: Hush Harbors — Finding Sacred Spaces 
+ in Times of Trouble
 LOCATION:Triangle-wide
-DESCRIPTION:Durham Parks and Recreation is hosting a MLK Day event on Satur
- day\, January 9\, 2027. MLK: Celebrating the Legacy Through the Arts will 
- take place from 2 to 5 p.m. at W.D. Hill Recreation Center\, 1308 Fayettev
- ille Street\, Durham\, North Carolina. This event is free and open to the 
- public. Pre-registration is not required. Look […] The post MLK Day: Cel
- ebrating the Legacy Through the Arts in Durham Jan. 9 appeared first on Tr
- iangle on the Cheap . | Source: Triangle on the Cheap | Cost: free
-URL:https://triangleonthecheap.com/mlk-event-celebrating-the-legacy-through
- -the-arts/
+DESCRIPTION:Friends of City of Raleigh Museum is presenting the 4th Emancip
+ ation Day Breakfast on Saturday\, January 9\, 2027\, from 9:30 to 11 a.m.\
+ , at City of Raleigh Museum\, 220 Fayetteville Street\, Raleigh\, North Ca
+ rolina. The event includes a hot breakfast and a talk by Reverend Lisa Yub
+ uah of Southeast Raleigh Table Church. Tickets are $20. […] The post Ema
+ ncipation Day Breakfast: Hush Harbors — Finding Sacred Spaces in Times o
+ f Trouble appeared first on Triangle on the Cheap . | Source: Triangle on 
+ the Cheap | Cost: moderate
+URL:https://triangleonthecheap.com/emancipation-day-breakfast/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-emancipation-day--documenting-freedom---historical-demonstra
+ tions-at-pope-house-museum-jan--9@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270109
+SUMMARY:Emancipation Day: Documenting Freedom — Historical Demonstrations
+  at Pope House Museum Jan. 9
+LOCATION:Triangle-wide
+DESCRIPTION:For Emancipation Day\, the Pope House Museum\, 511 S Wilmington
+  Street\, Raleigh\, North Carolina\, will be presenting Documenting Freedo
+ m: Historical Demonstrations. This free event takes place on Saturday\, Ja
+ nuary 9\, 2027\, from 10 a.m. to 4 p.m. No registration is required. Spiri
+ tuality\, Resistance and Persistence through the Freedom Struggle” On Ja
+ nuary 1\, 1863\, President Abraham […] The post Emancipation Day: Docume
+ nting Freedom — Historical Demonstrations at Pope House Museum Jan. 9 ap
+ peared fir | Source: Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/emancipation-day-tours-pope-house-museum
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-this-sacred-ground---a-reclamation-of-space-with-dr--eric-l-
+ -williams-of-duke-university-divinity-school@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270109
+SUMMARY:This Sacred Ground — A Reclamation of Space with Dr. Eric L. Will
+ iams of Duke University Divinity School
+LOCATION:Triangle-wide
+DESCRIPTION:Emancipation Day\, a long-standing North Carolina Tradition\, i
+ s a commemoration of the Emancipation Proclamation. Traditionally this was
+  celebrated on January 1st\, and included a parade and program\, followed 
+ by singing\, poetry reading\, and speeches by both black and white leaders
+ . On January 9\, 2027\, from 5:30 to 7 p.m.\, St. Mark’s Chapel at Morde
+ cai Historic […] The post This Sacred Ground — A Reclamation of Space 
+ with Dr. Eric L. Williams of Duke University Divinity School appeared firs
+ t on Tri | Source: Triangle on the Cheap | Cost: cheap
+URL:https://triangleonthecheap.com/emancipation-day-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T120000
 SUMMARY:DFM Winter Market
@@ -1510,7 +1831,7 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-make-and-mingle-saturdays--adults@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270109T150000
 DTEND;TZID=America/New_York:20270109T160000
 SUMMARY:Make and Mingle Saturdays (adults)
@@ -1521,7 +1842,7 @@ URL:https://alamancelibraries.libcal.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-mebane-gambit@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270109T150000
 DTEND;TZID=America/New_York:20270109T180000
 SUMMARY:Mebane Gambit
@@ -1535,7 +1856,7 @@ URL:https://alamancelibraries.libcal.com/event/18138583
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-duke-arts-presents--pacifica-quartet@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T160000
 SUMMARY:Duke Arts Presents: Pacifica Quartet
@@ -1553,7 +1874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10--to-beethoven-rather-than-to-seem---part-iii---gut-instinct-
  chamber-music-project@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270110T160000
 DTEND;TZID=America/New_York:20270110T160000
 SUMMARY:"To BEethoven Rather Than To Seem": Part III | Gut Instinct Chamber
@@ -1572,7 +1893,7 @@ URL:https://music.unc.edu/event/gut-instinct-jan27/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-10-member-appreciation-dance--mad--2027@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270110T190000
 DTEND;TZID=America/New_York:20270110T210000
 SUMMARY:Member Appreciation Dance (MAD) 2027
@@ -1588,7 +1909,7 @@ URL:https://tcdancers.org/new-events/2026/1/11/member-appreciation-dance-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270111T170000
 DTEND;TZID=America/New_York:20270111T190000
 SUMMARY:Weekday Carillon Recital
@@ -1605,7 +1926,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-dancing-folk-necktie-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T210000
 SUMMARY:Dancing Folk Necktie Dance
@@ -1623,8 +1944,25 @@ URL:https://tcdancers.org/new-events/laj8srcjhyd5awf-2swyp-gs3nl-ffgr2-dn5l
  dx4aa-ettx2-l8pl4-takzt-2sepn-b3azn
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-12-board-of-adjustment---regularly-scheduled@date-planning-vaul
+ t
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270112T083000
+DTEND;TZID=America/New_York:20270112T103000
+SUMMARY:Board of Adjustment - Regularly Scheduled
+LOCATION:Burlington
+DESCRIPTION:Event date: January 12\, 2027 Event Time: 08:30 AM - 10:30 AM L
+ ocation: 425 S Lexington Ave Burlington\, NC 27215 Description: This a Reg
+ ularly Scheduled Board of Adjustment Meeting. Meeting Agenda's can be acce
+ ssed here. Meeting Cancellations will be posted 10 days prior to the meeti
+ ng on the Board of Adjustment page. Please contact the Planning Department
+  at 336-222-5110 with any questions. | Source: City of Burlington (calenda
+ r RSS) | Cost: unknown
+URL:https://www.burlingtonnc.gov/Calendar.aspx?EID=9805
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-12-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T150000
 SUMMARY:Organ Demonstration
@@ -1641,7 +1979,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T190000
 SUMMARY:Weekday Carillon Recital
@@ -1658,7 +1996,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270113T130000
 DTEND;TZID=America/New_York:20270113T150000
 SUMMARY:Organ Demonstration
@@ -1675,7 +2013,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270113T170000
 DTEND;TZID=America/New_York:20270113T190000
 SUMMARY:Weekday Carillon Recital
@@ -1692,7 +2030,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-volunteer-valentine-card-making-kits@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Volunteer Valentine Card Making Kits
@@ -1708,7 +2046,7 @@ URL:https://alamancelibraries.libcal.com/event/18128610
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270114T130000
 DTEND;TZID=America/New_York:20270114T150000
 SUMMARY:Organ Demonstration
@@ -1725,7 +2063,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270114T170000
 DTEND;TZID=America/New_York:20270114T190000
 SUMMARY:Weekday Carillon Recital
@@ -1743,7 +2081,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-duke-arts-presents--an-evening-with-sutton-foster--with-spec
  ial-guest-megan-mcginnis@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270114T193000
 DTEND;TZID=America/New_York:20270114T213000
 SUMMARY:Duke Arts Presents: An Evening with Sutton Foster\, with special gu
@@ -1761,7 +2099,7 @@ URL:https://arts.duke.edu/events/an-evening-with-sutton-foster/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270115T170000
 DTEND;TZID=America/New_York:20270115T190000
 SUMMARY:Weekday Carillon Recital
@@ -1778,7 +2116,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-earspace---cmm-26-27@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270115T193000
 DTEND;TZID=America/New_York:20270115T193000
 SUMMARY:earspace | CMM 26-27
@@ -1795,8 +2133,25 @@ DESCRIPTION:FEATURING \nearspace \nearspace is an ensemble consisting of vi
 URL:https://music.unc.edu/event/earspace-cmm-jan27/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-under-the-silver-moon-lantern-parade-jan--16@date-planning-v
+ ault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270116
+SUMMARY:Under the Silver Moon Lantern Parade Jan. 16
+LOCATION:Triangle-wide
+DESCRIPTION:Under the Silver Moon Lantern Parade will take place in Downtow
+ n Cary Park on Saturday\, January 16\, 2027. Downtown Cary Park is at 327 
+ S Academy Street\, Cary\, North Carolina\, but the event specifically star
+ ts on Frantz Square Lawn. This event is free and open to the public! Gathe
+ r on Frantz Square Lawn at 6 […] The post Under the Silver Moon Lantern 
+ Parade Jan. 16 appeared first on Triangle on the Cheap . | Source: Triangl
+ e on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/lantern-parade-cary/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-16-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T120000
 SUMMARY:DFM Winter Market
@@ -1816,7 +2171,7 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-puzzle-swap@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270116T150000
 DTEND;TZID=America/New_York:20270116T170000
 SUMMARY:Puzzle Swap
@@ -1831,7 +2186,7 @@ URL:https://alamancelibraries.libcal.com/event/18100291
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-fiddle---bow-contra-dance--greensboro@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T223000
 SUMMARY:Fiddle & Bow Contra Dance (Greensboro)
@@ -1845,7 +2200,7 @@ URL:https://www.feetretreat.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-ncsu-contra-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T210000
 SUMMARY:NCSU Contra Dance
@@ -1858,7 +2213,7 @@ URL:https://tcdancers.org/new-events/2027/01/16/ncsu-contra-dance
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-dance-party-with-band-tbd@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T210000
 SUMMARY:Dance Party with Band TBD
@@ -1868,7 +2223,7 @@ URL:https://www.triangleswingdance.org/events/january-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-elon-university-----stupid-f--king-bird@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270116T193000
 DTEND;TZID=America/New_York:20270131T213000
 SUMMARY:Elon University -- "Stupid F**king Bird"
@@ -1881,7 +2236,7 @@ URL:https://elonperformingarts.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-duke-arts-presents--kings-return@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270116T193000
 DTEND;TZID=America/New_York:20270116T213000
 SUMMARY:Duke Arts Presents: Kings Return
@@ -1897,8 +2252,62 @@ DESCRIPTION:With harmonies so rich they often sound like a full choir\, Kin
 URL:https://arts.duke.edu/events/kings-return-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-17-tet-vietnamese-new-year-festival-jan-17@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270117
+SUMMARY:Tet Vietnamese New Year Festival Jan 17
+LOCATION:Triangle-wide
+DESCRIPTION:Celebrate the Vietnamese New Year at the Tet Vietnamese Year Fe
+ stival on Sunday\, January 17\, 2027\, at Dorton Arena\, 1025 Blue Ridge R
+ oad\, Raleigh\, North Carolina. Daytime festivities are from 10 a.m. to 6 
+ p.m. Admission is $15 in advanced and $20 at the door. Those under age 7 o
+ r over 70 are admitted for […] The post Tet Vietnamese New Year Festival
+  Jan 17 appeared first on Triangle on the Cheap . | Source: Triangle on th
+ e Cheap | Cost: moderate
+URL:https://triangleonthecheap.com/tet-vietnamese-new-year-festival-raleigh
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-north-carolina-vintage-bazaar-nc-state-fairgrounds-jan--16-a
+ nd-17@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270117
+SUMMARY:North Carolina Vintage Bazaar NC State Fairgrounds Jan. 16 and 17
+LOCATION:Triangle-wide
+DESCRIPTION:North Carolina Vintage Bazaar takes place Saturday\, January 16
+ \, and Sunday\, January 17\, 2027\, from 12 p.m. to 6 p.m. both days\, at 
+ the Expo Center at the N.C. State Fairgrounds\, 4285 Trinity Road\, Raleig
+ h\, North Carolina. Tickets start at $13.01 for a single day. Buy tickets 
+ here. Shop from 100+ vintage vendors. There’s a […] The post North Car
+ olina Vintage Bazaar NC State Fairgrounds Jan. 16 and 17 appeared first on
+  Triangle on the Cheap . | Source: Triangle on the Cheap | Cost: moderate
+URL:https://triangleonthecheap.com/north-carolina-vintage-bazaar/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-12th-annual-mlk-jr--speech-reenactment-at-millbrook-united-m
+ ethodist-church-jan-17@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270117T183000
+DTEND;TZID=America/New_York:20270117T203000
+SUMMARY:12th Annual MLK Jr. Speech Reenactment at Millbrook United Methodis
+ t Church Jan 17
+LOCATION:Triangle-wide
+DESCRIPTION:Millbrook United Methodist Church’s Racial Healing Team is pr
+ esenting the 12th Annual MLK Jr. Speech Reenactment on Sunday\, January 17
+ \, 2027\, from 4 to 6:30 p.m. This free event will take place in the Pryor
+ -Bradford Christian Ministry Center worship area of the church\, at 1712 E
+  Millbrook Road\, North Carolina. John Hoffler will perform “Our […] T
+ he post 12th Annual MLK Jr. Speech Reenactment at Millbrook United Methodi
+ st Church Jan 17 appeared first on Triangle on the Cheap . | Source: Trian
+ gle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/mlk-day-millbrook-united-methodist-churc
+ h/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-18-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270118T170000
 DTEND;TZID=America/New_York:20270118T190000
 SUMMARY:Weekday Carillon Recital
@@ -1915,7 +2324,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270119T130000
 DTEND;TZID=America/New_York:20270119T150000
 SUMMARY:Organ Demonstration
@@ -1932,7 +2341,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T190000
 SUMMARY:Weekday Carillon Recital
@@ -1949,7 +2358,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270120T130000
 DTEND;TZID=America/New_York:20270120T150000
 SUMMARY:Organ Demonstration
@@ -1966,7 +2375,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-20-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270120T170000
 DTEND;TZID=America/New_York:20270120T190000
 SUMMARY:Weekday Carillon Recital
@@ -1983,7 +2392,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270121T130000
 DTEND;TZID=America/New_York:20270121T150000
 SUMMARY:Organ Demonstration
@@ -2000,7 +2409,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270121T170000
 DTEND;TZID=America/New_York:20270121T190000
 SUMMARY:Weekday Carillon Recital
@@ -2017,7 +2426,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-ciompi-quartet--portfolio-project@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270121T173000
 DTEND;TZID=America/New_York:20270121T183000
 SUMMARY:Ciompi Quartet: Portfolio Project
@@ -2029,7 +2438,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-ciompi-quartet-and-durham-fellows-quartet--portfolio-project
  @date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270121T173000
 DTEND;TZID=America/New_York:20270121T193000
 SUMMARY:Ciompi Quartet and Durham Fellows Quartet: Portfolio Project
@@ -2046,7 +2455,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270122T170000
 DTEND;TZID=America/New_York:20270122T190000
 SUMMARY:Weekday Carillon Recital
@@ -2062,27 +2471,27 @@ DESCRIPTION:Each weekday at 5:00 p.m.\, a Duke Chapel carillonneur plays a
 URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-22-sourdough-bread-class-with-jon@date-planning-vault
-DTSTAMP:20261223T173907Z
+UID:2027-01-22-sold-out--sourdough-bread-class-with-jon@date-planning-vault
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270122T180000
 DTEND;TZID=America/New_York:20270122T200000
-SUMMARY:Sourdough Bread Class with Jon
+SUMMARY:SOLD OUT! Sourdough Bread Class with Jon
 LOCATION:Weaver Street Market\, 404 W Hargett St\, Raleigh\, NC 27603\, 404
   W Hargett St\,\, Raleigh\, NC\, NC\, 27603\, United States\, Carrboro
-DESCRIPTION:Join us at our Raleigh store on January 22nd from 6 to 8pm for 
- a Sourdough Bread Class led by Weaver Street Market’s own Bread Bakery M
- anager Jon McDonald! Flour\, water\, and salt. That’s all you need to ma
- ke tasty\, nutritious bread at home. Spend two hours with Jon learning how
-  to maintain a sourdough starter\, how to mix and shape dough\, and how to
-  bake your own bread at home. Students will leave with recipes\, some Weav
- er Street starter\, and dough they’ve mixed to jumpstart their own sourd
- ough j | Source: Weaver Street Market events (Carrboro) | Cost: free
+DESCRIPTION:THIS CLASS IS SOLD OUT! PLEASE CHECK OUT OUR OTHER EVENTS. Join
+  us at our Raleigh store on January 22nd from 6 to 8pm for a Sourdough Bre
+ ad Class led by Weaver Street Market’s own Bread Bakery Manager Jon McDo
+ nald! Flour\, water\, and salt. That’s all you need to make tasty\, nutr
+ itious bread at home. Spend two hours with Jon learning how to maintain a 
+ sourdough starter\, how to mix and shape dough\, and how to bake your own 
+ bread at home. Students will leave with recipes\, some Weaver Street start
+ er\, | Source: Weaver Street Market events (Carrboro) | Cost: free
 URL:https://www.weaverstreetmarket.coop/event/sourdough-bread-class-with-jo
  n/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-fourth-friday-contra@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T210000
 SUMMARY:Fourth Friday Contra
@@ -2098,7 +2507,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-north-raleigh-arts-and-creative-theatre-----the-last-days-of
  -judas-iscariot@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270122T193000
 DTEND;TZID=America/New_York:20270207T213000
 SUMMARY:North Raleigh Arts and Creative Theatre -- "The Last Days of Judas 
@@ -2111,7 +2520,7 @@ URL:https://www.nract.org/shows
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T120000
 SUMMARY:DFM Winter Market
@@ -2131,7 +2540,7 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-mebane-gambit@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270123T150000
 DTEND;TZID=America/New_York:20270123T180000
 SUMMARY:Mebane Gambit
@@ -2148,7 +2557,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-nc-symphony-chapel-hill-series--mozart-piano-concerto-no--25
  @date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270124T150000
 DTEND;TZID=America/New_York:20270124T170000
 SUMMARY:NC Symphony Chapel Hill Series: Mozart Piano Concerto No. 25
@@ -2159,7 +2568,7 @@ URL:https://www.ncsymphony.org
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270125T170000
 DTEND;TZID=America/New_York:20270125T190000
 SUMMARY:Weekday Carillon Recital
@@ -2176,7 +2585,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-25-dancing-folk-hat-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270125T190000
 DTEND;TZID=America/New_York:20270125T210000
 SUMMARY:Dancing Folk Hat Dance
@@ -2194,7 +2603,7 @@ URL:https://tcdancers.org/new-events/laj8srcjhyd5awf-2swyp-gs3nl-ffgr2-dn5l
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270126T130000
 DTEND;TZID=America/New_York:20270126T150000
 SUMMARY:Organ Demonstration
@@ -2211,7 +2620,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270126T170000
 DTEND;TZID=America/New_York:20270126T190000
 SUMMARY:Weekday Carillon Recital
@@ -2228,7 +2637,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270127T130000
 DTEND;TZID=America/New_York:20270127T150000
 SUMMARY:Organ Demonstration
@@ -2245,7 +2654,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-departmental-student-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270127T153500
 DTEND;TZID=America/New_York:20270127T153500
 SUMMARY:Departmental Student Recital
@@ -2260,7 +2669,7 @@ URL:https://music.unc.edu/event/dept-rec/2027-01-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270127T170000
 DTEND;TZID=America/New_York:20270127T190000
 SUMMARY:Weekday Carillon Recital
@@ -2278,7 +2687,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-playmakers-repertory-company-----the-piano-lesson@date-plann
  ing-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270127T193000
 DTEND;TZID=America/New_York:20270214T213000
 SUMMARY:PlayMakers Repertory Company -- "The Piano Lesson"
@@ -2291,7 +2700,7 @@ URL:https://playmakersrep.org/season/2026-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-organ-demonstration@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270128T130000
 DTEND;TZID=America/New_York:20270128T150000
 SUMMARY:Organ Demonstration
@@ -2308,7 +2717,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270128T170000
 DTEND;TZID=America/New_York:20270128T190000
 SUMMARY:Weekday Carillon Recital
@@ -2325,7 +2734,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-temple-theatre-----one-noble-journey@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270128T193000
 DTEND;TZID=America/New_York:20270131T213000
 SUMMARY:Temple Theatre -- "One Noble Journey"
@@ -2337,7 +2746,7 @@ URL:https://templeshows.org/season/2026-2027-mainstage/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-a-new-musical-title-tbd@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270129T133000
 DTEND;TZID=America/New_York:20270129T143000
 SUMMARY:A New Musical Title TBD
@@ -2348,7 +2757,7 @@ URL:https://theaterstudies.duke.edu/events/new-musical-title-tbd
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-weekday-carillon-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T190000
 SUMMARY:Weekday Carillon Recital
@@ -2364,8 +2773,25 @@ DESCRIPTION:Each weekday at 5:00 p.m.\, a Duke Chapel carillonneur plays a
 URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-29-daniel-seyfried--faculty-piano-recital@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T210000
+SUMMARY:Daniel Seyfried: Faculty Piano Recital
+LOCATION:East Duke 201 - Nelson Music Room\, Durham
+DESCRIPTION:Join Duke Music faculty member Daniel Seyfried for an expressiv
+ e piano recital exploring the fascinating musical connections between Fré
+ déric Chopin and Maurice Ravel. From Chopin's lyrical sensitivity and poe
+ tic expression to Ravel's shimmering harmonies and sophisticated musical t
+ extures\, this program illuminates how the artistic innovations of one com
+ poser helped shape the musical imagination of another.\n\nAn accomplished 
+ performer\, scholar\, and educator\, Seyfried brings a particular passion 
+ f | Source: Duke University Events -- Concert/Music | Cost: free
+URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-29-fifth-friday-challenging-contras@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270129T190000
 DTEND;TZID=America/New_York:20270129T210000
 SUMMARY:Fifth Friday Challenging Contras
@@ -2384,7 +2810,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-series-concert--american-musical-traditions--romanticism-to-
  modernism@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270129T193000
 DTEND;TZID=America/New_York:20270129T210000
 SUMMARY:SERIES CONCERT: American Musical Traditions: Romanticism to Moderni
@@ -2401,7 +2827,7 @@ URL:https://www.mallarmemusic.org/event/series-concert-american-musical-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270130T090000
 DTEND;TZID=America/New_York:20270130T120000
 SUMMARY:DFM Winter Market
@@ -2420,9 +2846,29 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
  1-30/
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-30-26th-annual-african-american-cultural-celebration---held-at-
+ north-carolina-museum-of-art-jan--30@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270130T103000
+DTEND;TZID=America/New_York:20270130T123000
+SUMMARY:26th Annual African American Cultural Celebration — held at North
+  Carolina Museum of Art Jan. 30
+LOCATION:Triangle-wide
+DESCRIPTION:North Carolina Museum of History’s 26th Annual African Americ
+ an Cultural Celebration will take place at North Carolina Museum of Art\, 
+ 2110 Blue Ridge Road\, Raleigh\, North Carolina\, since the NC Museum of H
+ istory is closed for renovation. The festival takes place Saturday\, Janua
+ ry 30\, 2027\, from 10:30 a.m. to 4 p.m. This is a free […] The post 26t
+ h Annual African American Cultural Celebration — held at North Carolina 
+ Museum of Art Jan. 30 appeared first on Triangle on the Cheap . | Source: 
+ Triangle on the Cheap | Cost: free
+URL:https://triangleonthecheap.com/african-american-cultural-celebration-no
+ rth-carolina-museum-history/
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-30-nc-symphony-chapel-hill-series--tchaikovsky-serenade-for-str
  ings@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270130T150000
 DTEND;TZID=America/New_York:20270130T170000
 SUMMARY:NC Symphony Chapel Hill Series: Tchaikovsky Serenade for Strings
@@ -2433,7 +2879,7 @@ URL:https://www.ncsymphony.org
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-raleigh-health-fair@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270130T150000
 DTEND;TZID=America/New_York:20270130T170000
 SUMMARY:Raleigh Health Fair
@@ -2448,25 +2894,26 @@ DESCRIPTION:Join Weaver Street Market in Raleigh for an afternoon of health
 URL:https://www.weaverstreetmarket.coop/event/raleigh-health-fair/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-30-poetry-workshop-with-ryan-clark@date-planning-vault
-DTSTAMP:20261223T173907Z
+UID:2027-01-30--poetry-and-the-radius-of-the-image--with-ryan-clark@date-pl
+ anning-vault
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270130T153000
 DTEND;TZID=America/New_York:20270130T170000
-SUMMARY:Poetry Workshop with Ryan Clark
+SUMMARY:"Poetry and the Radius of the Image" with Ryan Clark
 LOCATION:Mebane Public Library\, Mebane Public Library\, Mebane
 DESCRIPTION:We're gearing up early for National Poetry Month and our annual
   Alamance County Poetry Stroll by holding a series of poetry workshops! Jo
  in Ryan Clark to learn how to become the poet you didn’t know you could 
  be\, or to further refine your craft! We will have the Poetry Stroll appli
  cations at the workshop so participants can easily submit their poems at t
- he event\, or take them home to submit later. Register now\; seats are lim
- ited! Call (336) 570-6981 for more information. | Source: Mebane Public Li
- brary (LibCal) | Cost: free
+ he event or take them home to submit later. Poet Federico García Lorca cl
+ aimed that a metaphor requires two central components: "a form and a ra | 
+ Source: Mebane Public Library (LibCal) | Cost: free
 URL:https://alamancelibraries.libcal.com/event/18322248
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-volunteer-valentine-crafternoon@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270203T163000
 DTEND;TZID=America/New_York:20270203T190000
 SUMMARY:Volunteer Valentine Crafternoon
@@ -2482,7 +2929,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-03-the-dominican-jazz-project--la-isla-hispaniola--album-releas
  e-concert@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270203T193000
 DTEND;TZID=America/New_York:20270203T193000
 SUMMARY:The Dominican Jazz Project\, La Isla Hispaniola\, Album Release Con
@@ -2498,7 +2945,7 @@ URL:https://music.unc.edu/event/djp-la-isla-hispaniola/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-temple-theatre-----war-bonds@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270204T193000
 DTEND;TZID=America/New_York:20270207T213000
 SUMMARY:Temple Theatre -- "War Bonds"
@@ -2511,7 +2958,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-burning-coal-theatre-----gee-s-bend-----the-pitmen-painters-
  --repertory@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270204T193000
 DTEND;TZID=America/New_York:20270221T213000
 SUMMARY:Burning Coal Theatre -- "Gee's Bend" & "The Pitmen Painters" (reper
@@ -2524,7 +2971,7 @@ URL:https://burningcoal.org/season-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-04-chicago@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270204T193000
 DTEND;TZID=America/New_York:20270204T230000
 SUMMARY:Chicago
@@ -2542,7 +2989,7 @@ URL:https://downtowndurham.com/event/chicago/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-dpac-broadway-----waitress@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270205T193000
 DTEND;TZID=America/New_York:20270207T213000
 SUMMARY:DPAC Broadway -- "Waitress"
@@ -2556,7 +3003,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-aleck-karis--piano--and-susan-narucki--soprano---guest-artis
  ts-recital@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270205T193000
 DTEND;TZID=America/New_York:20270205T193000
 SUMMARY:Aleck Karis\, piano\, and Susan Narucki\, soprano | Guest Artists R
@@ -2572,7 +3019,7 @@ URL:https://music.unc.edu/event/karis-narucki-guestrec/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270206T090000
 DTEND;TZID=America/New_York:20270206T120000
 SUMMARY:DFM Winter Market
@@ -2592,7 +3039,7 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-valentine-s-pop-up-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270206T130000
 DTEND;TZID=America/New_York:20270206T150000
 SUMMARY:Valentine's Pop Up Market
@@ -2607,7 +3054,7 @@ URL:https://www.weaverstreetmarket.coop/event/valentines-pop-up-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-stand-up-comedy@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270206T130000
 DTEND;TZID=America/New_York:20270206T150000
 SUMMARY:Stand-Up Comedy
@@ -2624,7 +3071,7 @@ URL:https://alamancelibraries.libcal.com/event/17718421
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-first-saturday-contra@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T210000
 SUMMARY:First Saturday Contra
@@ -2639,7 +3086,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-uncg-school-of-theatre-----taylor-takeback--27@date-planning
  -vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270206T193000
 DTEND;TZID=America/New_York:20270207T213000
 SUMMARY:UNCG School of Theatre -- "Taylor Takeback '27"
@@ -2651,7 +3098,7 @@ URL:https://vpa.uncg.edu/theatre/productions/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-07-triangle-choral-festival@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270207T160000
 DTEND;TZID=America/New_York:20270207T173000
 SUMMARY:Triangle Choral Festival
@@ -2662,7 +3109,7 @@ URL:https://calendar.duke.edu/index?cf%5B%5D=Concert%2FMusic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-08-dancing-folk-fancy-pants-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270208T190000
 DTEND;TZID=America/New_York:20270208T210000
 SUMMARY:Dancing Folk Fancy Pants Dance
@@ -2682,7 +3129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10--last-words--last-works--with-victor-rosenbaum--piano---wsn-
  26-27@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270210T193000
 DTEND;TZID=America/New_York:20270210T193000
 SUMMARY:"Last Words\, Last Works" with Victor Rosenbaum\, piano | WSN 26-27
@@ -2701,7 +3148,7 @@ URL:https://music.unc.edu/event/rosenbaumpiano-wsn26-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-the-people@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270211T160000
 DTEND;TZID=America/New_York:20270211T170000
 SUMMARY:The People
@@ -2712,7 +3159,7 @@ URL:https://theaterstudies.duke.edu/events/people
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-11-masterclass-with-victor-rosenbaum--piano@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270211T170000
 DTEND;TZID=America/New_York:20270211T170000
 SUMMARY:Masterclass with Victor Rosenbaum\, piano
@@ -2727,7 +3174,7 @@ URL:https://music.unc.edu/event/pianomc-rosenbaum/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-the-people@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270212T160000
 DTEND;TZID=America/New_York:20270212T170000
 SUMMARY:The People
@@ -2738,7 +3185,7 @@ URL:https://theaterstudies.duke.edu/events/people-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-second-friday-contra@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270212T190000
 DTEND;TZID=America/New_York:20270212T210000
 SUMMARY:Second Friday Contra
@@ -2751,7 +3198,7 @@ URL:https://tcdancers.org/new-events/2027-01-08/second-friday-contra-25zzn
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-theatre-raleigh-----the-third-man@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270212T193000
 DTEND;TZID=America/New_York:20270228T213000
 SUMMARY:Theatre Raleigh -- "The Third Man"
@@ -2763,7 +3210,7 @@ URL:https://www.theatreraleigh.com/2026-main-stage-season
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T120000
 SUMMARY:DFM Winter Market
@@ -2783,7 +3230,7 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-stand-up-comedy@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270213T133000
 DTEND;TZID=America/New_York:20270213T151500
 SUMMARY:Stand-Up Comedy
@@ -2793,7 +3240,7 @@ URL:https://alamancelibraries.libcal.com/event/17718422
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-mebane-gambit@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270213T153000
 DTEND;TZID=America/New_York:20270213T183000
 SUMMARY:Mebane Gambit
@@ -2809,7 +3256,7 @@ URL:https://alamancelibraries.libcal.com/event/18323822
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-the-people@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270213T160000
 DTEND;TZID=America/New_York:20270213T170000
 SUMMARY:The People
@@ -2821,7 +3268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-nc-state-university-theatre-----spring-awakening@date-planni
  ng-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270218T193000
 DTEND;TZID=America/New_York:20270221T213000
 SUMMARY:NC State University Theatre -- "Spring Awakening"
@@ -2834,7 +3281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-18-theatre-in-the-park------title-of-show----musical@date-plann
  ing-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270218T193000
 DTEND;TZID=America/New_York:20270228T213000
 SUMMARY:Theatre in the Park -- "[title of show]" (musical)
@@ -2846,7 +3293,7 @@ URL:https://www.theatreinthepark.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-unc-jazz-combos-4--5--6-with-wes-parker@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270219T140000
 DTEND;TZID=America/New_York:20270219T140000
 SUMMARY:UNC Jazz Combos 4\, 5\, 6 with Wes Parker
@@ -2862,7 +3309,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-uncg-school-of-theatre-----urinetown---musical@date-planning
  -vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270219T193000
 DTEND;TZID=America/New_York:20270228T213000
 SUMMARY:UNCG School of Theatre -- "Urinetown" (musical)
@@ -2875,7 +3322,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-raleigh-little-theatre-----finding-nemo---musical@date-plann
  ing-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270219T193000
 DTEND;TZID=America/New_York:20270307T213000
 SUMMARY:Raleigh Little Theatre -- "Finding Nemo" (musical)
@@ -2887,7 +3334,7 @@ URL:https://raleighlittletheatre.org/26-27season/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-dfm-winter-market@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270220T090000
 DTEND;TZID=America/New_York:20270220T120000
 SUMMARY:DFM Winter Market
@@ -2907,7 +3354,7 @@ URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-stand-up-comedy@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270220T130000
 DTEND;TZID=America/New_York:20270220T150000
 SUMMARY:Stand Up Comedy
@@ -2924,7 +3371,7 @@ URL:https://alamancelibraries.libcal.com/event/17718423
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-spring-playhouse-shorts@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270220T153000
 DTEND;TZID=America/New_York:20270220T173000
 SUMMARY:Spring Playhouse Shorts
@@ -2935,7 +3382,7 @@ URL:https://theaterstudies.duke.edu/events/spring-playhouse-shorts-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-mebane-gambit@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270220T153000
 DTEND;TZID=America/New_York:20270220T183000
 SUMMARY:Mebane Gambit
@@ -2950,8 +3397,24 @@ DESCRIPTION:General interest. Drop in and play chess in a casual chess club
 URL:https://alamancelibraries.libcal.com/event/18323823
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-20-alamance-county-read-in@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270220T160000
+DTEND;TZID=America/New_York:20270220T180000
+SUMMARY:Alamance County Read In
+LOCATION:Mebane Public Library\, Mebane
+DESCRIPTION:Mebane Arts and Community Center. All Ages. The Alamance County
+  Public Libraries and Burlington Alumnae Chapter of Delta Sigma Theta Soro
+ rity\, Inc. will host the 2027 Alamance County Read-In at the Mebane Arts 
+ and Community Center. Join us to celebrate the works of African American a
+ uthors and promote literacy within our community. Read excerpts from your 
+ favorite author. Share your own words. Just come to listen. | Source: Meba
+ ne Public Library (LibCal) | Cost: free
+URL:https://alamancelibraries.libcal.com/event/16465642
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-20-fiddle---bow-contra-dance--greensboro@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270220T190000
 DTEND;TZID=America/New_York:20270220T223000
 SUMMARY:Fiddle & Bow Contra Dance (Greensboro)
@@ -2966,7 +3429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-duke-theater-studies----spring-playhouse-shorts@date-plannin
  g-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270220T193000
 DTEND;TZID=America/New_York:20270221T213000
 SUMMARY:Duke Theater Studies -- Spring Playhouse Shorts
@@ -2978,7 +3441,7 @@ URL:https://theaterstudies.duke.edu/events
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-ely-oaks-at-the-fruit@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270220T210000
 DTEND;TZID=America/New_York:20270221T000000
 SUMMARY:ELY OAKS at The Fruit
@@ -2993,7 +3456,7 @@ URL:https://downtowndurham.com/event/ely-oaks-at-the-fruit/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-spring-playhouse-shorts@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270221T153000
 DTEND;TZID=America/New_York:20270221T173000
 SUMMARY:Spring Playhouse Shorts
@@ -3004,7 +3467,7 @@ URL:https://theaterstudies.duke.edu/events/spring-playhouse-shorts-1
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-21-ncsu-contra-dance@date-planning-vault
-DTSTAMP:20261223T173907Z
+DTSTAMP:20261230T230502Z
 DTSTART;TZID=America/New_York:20270221T190000
 DTEND;TZID=America/New_York:20270221T210000
 SUMMARY:NCSU Contra Dance
@@ -3014,5 +3477,310 @@ DESCRIPTION:Band: TBD Caller: TBD Beginner Lesson at 6:30\, Dancing from 7
   $15 (Cash or Venmo) Sponsored by NCSU Contra Club | Source: Triangle Coun
  try Dancers (contra/waltz/ECD) | Cost: cheap
 URL:https://tcdancers.org/new-events/2027/02/21/ncsu-contra-dance
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-dancing-folk-tie-dye-dance@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270222T190000
+DTEND;TZID=America/New_York:20270222T210000
+SUMMARY:Dancing Folk Tie Dye Dance
+LOCATION:Jubilee Baptist Church\, Carrboro/Durham
+DESCRIPTION:You are invited (not required) to wear something tie dye for th
+ e dance. Band: Light Reaction (Kathleen Fownes and Jim Fownes) Caller: Emi
+ ly Rush 5:30 – 6:30 Set up and light potluck. Bring finger foods for you
+ rself and other 6:30 - 7:00: Lesson 7:00 - 8:30: Dance 8:30 - 9:30 Closing
+  song and clean up and connection. We’ll have an after dance refreshing 
+ refreshment. Donations accepted at the door. This event is sponsored by Da
+ ncing Folk | Source: Triangle Country Dancers (contra/waltz/ECD) | Cost: m
+ oderate
+URL:https://tcdancers.org/new-events/laj8srcjhyd5awf-2swyp-gs3nl-ffgr2-dn5l
+ m-fz797-ws653-7kl4j-4xlyd-gd5pw-b44lr-8tseh-exxre-8x3cb-wxkt5-9zf85-dzfsh-
+ dx4aa-gmryd-gzd4r-2a8ld-fc3g5-wmpl7-yzmb5
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-schubert---mozart-fest---wsn-26-27@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270223T193000
+DTEND;TZID=America/New_York:20270223T193000
+SUMMARY:Schubert - Mozart Fest | WSN 26-27
+LOCATION:James and Susan Moeser Auditorium in Hill Hall\, 145 E. Cameron Av
+ e\, Chapel Hill\, NC\, 27599\, United States\, Chapel Hill
+DESCRIPTION:FEATURING \nGrace Anderson\, cello\nNicholas DiEugenio\, violin
+ \nSimon Ertz\, viola\nLeonid Finkelshteyn\, bass\nEunho Kim\, violin\nJess
+ ica Kunttu\, bassoon\nAnna Lampidis\, oboe\nRachel Niketopoulos\, horn\nDo
+ nald Oehler\, clarinet \n  \nPROGRAM \nFranz Schubert  Octet in F major\
+ , D. 803\nW.A. Mozart  Oboe Quartet in F major\, K. 370/368b \n  \nTICKE
+ TS \n$15 general admission\n$10 students\, faculty\, and staff\nFree UN
+ C Music students\, faculty\, and staff \nPurchase tickets online. Tickets 
+ are also available at the door\, 30 | Source: UNC Chapel Hill Dept. of Mus
+ ic | Cost: cheap
+URL:https://music.unc.edu/event/schubertmozartfest-wsn-26-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-unc-symphony-orchestra-student-showcase---mfe-26-27@date-pla
+ nning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270224T193000
+DTEND;TZID=America/New_York:20270224T193000
+SUMMARY:UNC Symphony Orchestra Student Showcase | MFE 26-27
+LOCATION:James and Susan Moeser Auditorium in Hill Hall\, 145 E. Cameron Av
+ e\, Chapel Hill\, NC\, 27599\, United States\, Chapel Hill
+DESCRIPTION:FEATURING \nUNC Symphony Orchestra\, directed by Dr. Evan Harge
+ r\nfeaturing winners of the Annual Concerto and Aria Competition:\nMichael
+  Chen\, alto saxophone\nJustin Lee\, clarinet\nJohnPaul Savino\, tenor \n
+  \nPROGRAM \nKenneth Fuchs  Rush\, Evening\, Morning\nfeaturing Michael 
+ Chen\, alto saxophone \nAnte Grgin  Concertino for Clarinet and Orchestra
+ \nfeaturing Justin Lee\, clarinet \nGiuseppa Verdi  La Traviata\, Lunge d
+ a lei … Dei miei bollenti spiriti\nGiacomo Puccini  La Bohéme\, Che ge
+ lida manina\nfeaturing Jo | Source: UNC Chapel Hill Dept. of Music | Cost:
+  cheap
+URL:https://music.unc.edu/event/uncso-student-showcase-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-unc-jazz-faculty---2027-carolina-jazz-festival@date-planning
+ -vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270225T190000
+DTEND;TZID=America/New_York:20270225T210000
+SUMMARY:UNC Jazz Faculty | 2027 Carolina Jazz Festival
+LOCATION:Sharp 9 Gallery\, 4608 Industry Ln\, Durham\, NC\, 27713\, United 
+ States\, Chapel Hill
+DESCRIPTION:FEATURING \nUNC Jazz Faculty with guest Jim Ketch \n  \nPROGRA
+ M \nTBA \n  \nTICKETS \n$20-35 general admission \nTickets are sold dire
+ ctly by Sharp 9 Gallery. \n  \nPARKING \nPlease plan to arrive early as p
+ arking on campus can be tricky. Learn more about parking and directions 
+ to UNC-Chapel Hill’s campus. \n\nThis concert is part of the 2027 Carol
+ ina Jazz Festival\, February 25–27\, 2027. | Source: UNC Chapel Hill Dep
+ t. of Music | Cost: moderate
+URL:https://music.unc.edu/event/jazzfac-cjf2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-unc-kenan-theatre-company-----eurydice@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270301T213000
+SUMMARY:UNC Kenan Theatre Company -- "Eurydice"
+LOCATION:Center for Dramatic Art\, UNC\, Chapel Hill
+DESCRIPTION:Runs Feb 25-Mar 1\, 2027. Sarah Ruhl's love story. Student main
+ stage\; 7:30pm Thu-Sun\, 2pm Sun matinee\, 5:30pm Mon. Price not published
+ . Source: Events/Theater.md. | Source: Manual (confirmed by hand) | Cost: 
+ unknown
+URL:https://drama.unc.edu/theatre-companies/kenan-theatre-company/current-s
+ eason/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-temple-theatre-----red--white---temple---patriotic-revue@dat
+ e-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270314T213000
+SUMMARY:Temple Theatre -- "Red\, White & Temple" (patriotic revue)
+LOCATION:Temple Theatre\, Sanford
+DESCRIPTION:Runs Feb 25-Mar 14\, 2027. About 60 min from Mebane. Prices not
+  listed (919-774-4155). Times vary (verify). Source: Events/Theater.md. | 
+ Source: Manual (confirmed by hand) | Cost: unknown
+URL:https://templeshows.org/season/2026-2027-mainstage/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-unc-jazz-combos-with-jim-ketch---2027-carolina-jazz-festival
+ @date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270226T150000
+DTEND;TZID=America/New_York:20270226T170000
+SUMMARY:UNC Jazz Combos with Jim Ketch | 2027 Carolina Jazz Festival
+LOCATION:James and Susan Moeser Auditorium in Hill Hall\, 145 E. Cameron Av
+ e\, Chapel Hill\, NC\, 27599\, United States\, Chapel Hill
+DESCRIPTION:FEATURING \nUNC Jazz Combos with guest Jim Ketch \n  \nPROGRAM
+  \nTBA \n  \nPARKING \nPlease plan to arrive early as parking on campus c
+ an be tricky. Learn more about parking and directions to UNC-Chapel Hill
+ ’s campus. \n\nThis concert is part of the 2027 Carolina Jazz Festival\
+ , February 25–27\, 2027. | Source: UNC Chapel Hill Dept. of Music | Cost
+ : unknown
+URL:https://music.unc.edu/event/jazzcombos-cjf2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-bluey-s-big-play@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270226T180000
+DTEND;TZID=America/New_York:20270226T200000
+SUMMARY:Bluey's Big Play
+LOCATION:DPAC Presented by First Horizon\, 123 Vivian St / William V. "Bill
+ " Bell Way\, Durham\, 27701\, Durham
+DESCRIPTION:This is Bluey’s Big Play\, For Real Life. \nWhen Dad feels li
+ ke a little bit of time out\, Bluey and Bingo have other plans! Join them 
+ as they pull out all of the games and cleverness at their disposal to get 
+ Dad off that bean bag. \nBluey’s Big Play is a theatrical adaptation of 
+ the Emmy® awardwinning children’s television series\, with an original 
+ story by Bluey creator Joe Brumm\, and new music by Bluey composer\, Joff 
+ Bush. \nJoin Bluey and her family in their first live theatre show made ju
+ st for y | Source: Downtown Durham Inc. (concerts) | Cost: unknown
+URL:https://downtowndurham.com/event/blueys-big-play/2027-02-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-come-on-a-culinary-adventure-with-glenn@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270226T180000
+DTEND;TZID=America/New_York:20270226T200000
+SUMMARY:Come on a Culinary Adventure with Glenn
+LOCATION:Weaver Street Market\, 404 W Hargett St\, Raleigh\, NC 27603\, 404
+  W Hargett St\,\, Raleigh\, NC\, NC\, 27603\, United States\, Carrboro
+DESCRIPTION:Glenn bakes pot pies\nJoin our Executive Chef Glenn Lozuke for 
+ a culinary adventure in our Raleigh upstairs kitchen on 2/26 from 6pm to 8
+ pm! Check back for more information – coming soon! | Source: Weaver Stre
+ et Market events (Carrboro) | Cost: free
+URL:https://www.weaverstreetmarket.coop/event/come-on-a-culinary-adventure-
+ with-glenn/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-fourth-friday-contra@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270226T190000
+DTEND;TZID=America/New_York:20270226T210000
+SUMMARY:Fourth Friday Contra
+LOCATION:Reality Ministries\, Carrboro/Durham
+DESCRIPTION:Band: Hollertones Stringband Caller: Thomas Begley Lesson at 7:
+ 30\, Dancing from 8 - 11 Admission: Sliding $10-$30 Sponsored by Triangle 
+ Country Dancers | Source: Triangle Country Dancers (contra/waltz/ECD) | Co
+ st: cheap
+URL:https://tcdancers.org/new-events/gl3zfawx83lpw3f
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-justice-theater-project-----the-african-company-presents-ric
+ hard-iii@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270226T193000
+DTEND;TZID=America/New_York:20270314T213000
+SUMMARY:Justice Theater Project -- "The African Company Presents Richard II
+ I"
+LOCATION:Justice Theater Project\, Raleigh
+DESCRIPTION:Runs Feb 26-Mar 14\, 2027. Single-ticket price not found (919-2
+ 64-7089). Times (verify). Source: Events/Theater.md. | Source: Manual (con
+ firmed by hand) | Cost: unknown
+URL:https://www.thejusticetheaterproject.org/season-2627
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-afroborinqueños--à-bomba-jazz-suite---2027-carolina-jazz-f
+ estival@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270226T193000
+DTEND;TZID=America/New_York:20270226T193000
+SUMMARY:Afroborinqueños: À Bomba Jazz Suite | 2027 Carolina Jazz Festival
+LOCATION:James and Susan Moeser Auditorium in Hill Hall\, 145 E. Cameron Av
+ e\, Chapel Hill\, NC\, 27599\, United States\, Chapel Hill
+DESCRIPTION:FEATURING \nJuan Álamo and Marimjazzia\nfeaturing Ivan Renta\,
+  Carly Maldonado\, and Ramón Vázquez \n  \nPROGRAM \nTBA \n  \nPARKING
+  \nPlease plan to arrive early as parking on campus can be tricky. Learn m
+ ore about parking and directions to UNC-Chapel Hill’s campus. \n\nThis
+  concert is part of the 2027 Carolina Jazz Festival\, February 25-27\, 20
+ 27. | Source: UNC Chapel Hill Dept. of Music | Cost: unknown
+URL:https://music.unc.edu/event/afroborinquenos-cjf2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-essentially-ellington-high-school-jazz-festival---2027-carol
+ ina-jazz-festival@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270227T090000
+DTEND;TZID=America/New_York:20270227T173000
+SUMMARY:Essentially Ellington High School Jazz Festival | 2027 Carolina Jaz
+ z Festival
+LOCATION:James and Susan Moeser Auditorium in Hill Hall\, 145 E. Cameron Av
+ e\, Chapel Hill\, NC\, 27599\, United States\, Chapel Hill
+DESCRIPTION:FEATURING \nHigh school jazz bands and combos\nUNC Jazz Band wi
+ th guest Jim Ketch\, directed by Rahsaan Barber \n  \nPROGRAM \nTBA \n3:3
+ 0-4:15 PM UNC Jazz Band\, Rahsaan Barber\, Director\, featuring guest arti
+ st Jim Ketch\, Moeser Auditorium\n4:30 PM Awards Ceremony\, Moeser Auditor
+ ium \n  \nPARKING \nPlease plan to arrive early as parking on campus can 
+ be tricky. Learn more about parking and directions to UNC-Chapel Hill’
+ s campus. \n\nThis concert is part of the 2027 Carolina Jazz Festival\, F
+ ebruary 25-27\, 2027 | Source: UNC Chapel Hill Dept. of Music | Cost: unkn
+ own
+URL:https://music.unc.edu/event/eehs-jazzfest2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-dfm-winter-market@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270227T090000
+DTEND;TZID=America/New_York:20270227T120000
+SUMMARY:DFM Winter Market
+LOCATION:Durham Central Park\, 501 Foster Street\, Durham\, NC\, 27701\, Un
+ ited States\, Durham
+DESCRIPTION:The Durham Farmers’ Market is a community of farmers\, grower
+ s and crafters. We are strongly committed to local products: every item yo
+ u see at the market was produced by the people selling it\, and it all com
+ es from no more than 70 miles away. \nDuring the winter\, The Durham Farme
+ rs’ Market is open every Saturday morning from 9am-Noon for local produc
+ e\, flowers\, crafts and more! The main season and the Wednesday Market wi
+ ll re-open from 3-6pm in the spring of 2027. \nIf you’d like more inform
+ ation  | Source: Durham Central Park (incl. PLAYlist concert series) | Cos
+ t: free
+URL:https://durhamcentralpark.org/upcoming-event/dfm-winter-market-2/2027-0
+ 2-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-mebane-gambit@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270227T153000
+DTEND;TZID=America/New_York:20270227T183000
+SUMMARY:Mebane Gambit
+LOCATION:Mebane Public Library\, Mebane Public Library\, Mebane
+DESCRIPTION:General interest. Drop in and play chess in a casual chess club
+  environment. Some tournament chess mats and clocks will be provided\; par
+ ticipants are encouraged to bring and keep track of their own! Chess Revie
+ w: 15 minutes at the beginning of the program is reserved for review of a 
+ famous game or learn a move to help improve your chess game. For more info
+ rmation call 919-563-6431.\n\n | Source: Mebane Public Library (LibCal) | 
+ Cost: free
+URL:https://alamancelibraries.libcal.com/event/18323824
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-living-history-from-the-rock-wall@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270228T130000
+DTEND;TZID=America/New_York:20270228T153000
+SUMMARY:Living History from the Rock Wall
+LOCATION:Weaver Street Market\, 101 East Weaver Street\, Carrboro NC 27510\
+ , Carrboro
+DESCRIPTION:In celebration of Black History Month\, we are collaborating wi
+ th the Marian Cheek Jackson Center for the 4rd year to share the stories o
+ f Chapel Hill and Carrboro’s Black history. The Marian Cheek Jackson Cen
+ ter is a public history non-profit that works to honor the legacy of histo
+ ric Black neighborhoods\, Black history\, and advocate for housing justice
+ .\nLearn local history through the voices of local poets\, speakers\, and 
+ historians. This free event invites you to explore the legacy and impact o
+ f | Source: Weaver Street Market events (Carrboro) | Cost: free
+URL:https://www.weaverstreetmarket.coop/event/living-history-from-the-rock-
+ wall-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-ciompi---friends--appalachian-spring@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270228T140000
+DTEND;TZID=America/New_York:20270228T153000
+SUMMARY:Ciompi & Friends: Appalachian Spring
+LOCATION:Baldwin Auditorium\, Duke\, Durham
+DESCRIPTION:Copland's Appalachian Spring in its chamber version. Free\, tic
+ ket required. | Source: Manual (confirmed by hand) | Cost: free
+URL:https://ciompi.org/event-calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28--to-beethoven-rather-than-to-seem---part-iv---gut-instinct-c
+ hamber-music-project@date-planning-vault
+DTSTAMP:20261230T230502Z
+DTSTART;TZID=America/New_York:20270228T170000
+DTEND;TZID=America/New_York:20270228T170000
+SUMMARY:"To BEethoven Rather Than To Seem": Part IV | Gut Instinct Chamber 
+ Music Project
+LOCATION:Person Hall\, 181 E Cameron Ave\, Chapel Hill\, NC\, 27514\, Unite
+ d States\, Chapel Hill
+DESCRIPTION:FEATURING \nNicholas DiEguenio\, violin\nMimi Solomon\, piano \
+ n  \nPROGRAM \nFeaturing Beethoven’s final Violin Sonata\, the elegiac 
+ and enigmatic op. 96\, along with Tonia Ko’s Tribute: Axis II \nThis se
+ ason\, Gut Instinct takes on the large-scale project “To Beethoven Rathe
+ r Than To Seem\,” marking 200 years since Beethoven’s death and 250 si
+ nce the U.S. Declaration of Independence. Over the course of five concerts
+ \, Nicholas DiEugenio and pianist Mimi Solomon will present all ten Beetho
+ ven Sonatas on per | Source: UNC Chapel Hill Dept. of Music | Cost: unknow
+ n
+URL:https://music.unc.edu/event/gut-instinct-feb27/
 END:VEVENT
 END:VCALENDAR
